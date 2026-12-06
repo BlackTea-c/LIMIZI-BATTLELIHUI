@@ -1,7 +1,7 @@
 {
-  "version": "1.1",
-  "baseUrl": "https://raw.githubusercontent.com/BlackTea-c/LIMIZI-BATTLELIHUI/main/assets/q_sprites/",
-  "cdnFallback": "https://cdn.jsdelivr.net/gh/BlackTea-c/LIMIZI-BATTLELIHUI@main/assets/q_sprites/",
+  "version": "1.2",
+  "baseUrl": "https://cdn.jsdelivr.net/gh/BlackTea-c/LIMIZI-BATTLELIHUI@main/assets/q_sprites/",
+  "cdnFallback": "https://raw.githubusercontent.com/BlackTea-c/LIMIZI-BATTLELIHUI/main/assets/q_sprites/",
   "aliases": {
     "沐子": "李沐子",
     "慕茹月": "慕如月",
@@ -5108,7 +5108,7 @@
     },
     "虞美人": {
       "file": "虞美人/sprites_8f.webp",
-      "sizeKB": 115.2,
+      "sizeKB": 115.3,
       "cols": 8,
       "rows": 1,
       "frameWidth": 256,
@@ -7252,7 +7252,7 @@
     },
     "主角_男_时空": {
       "file": "主角_男_时空/atlas_8x11.webp",
-      "sizeKB": 831,
+      "sizeKB": 916.5,
       "cols": 8,
       "rows": 11,
       "frameWidth": 192,
@@ -7330,11 +7330,251 @@
           "holdLast": true
         }
       }
+    },
+    "主角_男_因果": {
+      "file": "主角_男_因果/atlas_8x11.webp",
+      "sizeKB": 844.9,
+      "cols": 8,
+      "rows": 11,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 12.38,
+      "root": "因果",
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 8,
+          "loop": true,
+          "pingpong": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 24,
+          "count": 8,
+          "fps": 11,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 24,
+          "count": 8,
+          "fps": 11,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "dodge": {
+          "start": 32,
+          "count": 8,
+          "fps": 13,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 40,
+          "count": 12,
+          "fps": 13,
+          "loop": false,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 52,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 60,
+          "count": 16,
+          "fps": 11,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 76,
+          "count": 8,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_男_混沌": {
+      "file": "主角_男_混沌/atlas_8x11.webp",
+      "sizeKB": 791.9,
+      "cols": 8,
+      "rows": 11,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 12.38,
+      "root": "混沌",
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 8,
+          "loop": true,
+          "pingpong": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 24,
+          "count": 8,
+          "fps": 11,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 24,
+          "count": 8,
+          "fps": 11,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "dodge": {
+          "start": 32,
+          "count": 8,
+          "fps": 13,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 40,
+          "count": 12,
+          "fps": 13,
+          "loop": false,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 52,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 60,
+          "count": 16,
+          "fps": 11,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 76,
+          "count": 8,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_男_轮回": {
+      "file": "主角_男_轮回/atlas_8x11.webp",
+      "sizeKB": 970.9,
+      "cols": 8,
+      "rows": 11,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 12.38,
+      "root": "轮回",
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 8,
+          "loop": true,
+          "pingpong": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 24,
+          "count": 8,
+          "fps": 11,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 24,
+          "count": 8,
+          "fps": 11,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "dodge": {
+          "start": 32,
+          "count": 8,
+          "fps": 13,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 40,
+          "count": 12,
+          "fps": 13,
+          "loop": false,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 52,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 60,
+          "count": 16,
+          "fps": 11,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 76,
+          "count": 8,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
     }
   },
   "rootVariants": {
     "主角_男": {
-      "时空": "主角_男_时空"
+      "时空": "主角_男_时空",
+      "因果": "主角_男_因果",
+      "混沌": "主角_男_混沌",
+      "轮回": "主角_男_轮回"
     }
   }
 }
