@@ -1,0 +1,866 @@
+{
+  "version": "4.3-categorized",
+  "layout": "card_art/<category>/<key>.webp",
+  "total_assets": 70,
+  "ui": {
+    "card_back": "ui/card_back.webp"
+  },
+  "fields": {
+    "leiyu": {
+      "file": "field/leiyu.webp",
+      "name": "九霄雷雨",
+      "effect": "全场雷系功法伤害 +25%，金属器物易引雷触发「克」"
+    },
+    "lingmai": {
+      "file": "field/lingmai.webp",
+      "name": "上古灵脉",
+      "effect": "每回合额外回复 1 点灵力，吐纳与疗伤效果 +30%"
+    },
+    "guiling": {
+      "file": "field/guiling.webp",
+      "name": "归零天幕",
+      "effect": "双方全伤害 +35%，气运牌受压制，神品卡触发「斩杀」线提升"
+    }
+  },
+  "char": {
+    "yuhuobian": {
+      "file": "char/yuhuobian.webp",
+      "owner": "慕如月",
+      "sample_name": "浴火鞭·火魅",
+      "card_type": "atk",
+      "match_keywords": [
+        "慕如月",
+        "浴火鞭",
+        "火魅术",
+        "绝灵禁制"
+      ]
+    },
+    "tanlangci": {
+      "file": "char/tanlangci.webp",
+      "owner": "红狼",
+      "sample_name": "贪狼红刺·毒蜂",
+      "card_type": "atk",
+      "match_keywords": [
+        "红狼",
+        "贪狼红刺",
+        "寻踪毒蜂",
+        "玄武肤甲"
+      ]
+    },
+    "ziyouhudie": {
+      "file": "char/ziyouhudie.webp",
+      "owner": "墨幽兰",
+      "sample_name": "紫幽幻蝶舞",
+      "card_type": "util",
+      "match_keywords": [
+        "墨幽兰",
+        "紫幽幻蝶",
+        "幻蝶之舞",
+        "翩迁纷飞"
+      ]
+    },
+    "duyanzhenlong": {
+      "file": "char/duyanzhenlong.webp",
+      "owner": "叶炼",
+      "sample_name": "独眼真龙·烈日",
+      "card_type": "atk",
+      "match_keywords": [
+        "叶炼",
+        "独眼真龙",
+        "烈日悬空",
+        "气吞山河"
+      ]
+    },
+    "yinyuanjing": {
+      "file": "char/yinyuanjing.webp",
+      "owner": "镜花婆婆",
+      "sample_name": "姻缘镜·断情绝",
+      "card_type": "util",
+      "match_keywords": [
+        "镜花婆婆",
+        "姻缘镜",
+        "断情绝"
+      ]
+    },
+    "bingyuxie": {
+      "file": "char/bingyuxie.webp",
+      "owner": "凌纱璃",
+      "sample_name": "融雪开山剑",
+      "card_type": "atk",
+      "match_keywords": [
+        "凌纱璃",
+        "融雪开山剑",
+        "千韧冰锥",
+        "冰玉鞋",
+        "玄冰雾纱裙"
+      ]
+    },
+    "xuefuyongye": {
+      "file": "char/xuefuyongye.webp",
+      "owner": "洛茜娅·德古拉",
+      "sample_name": "血蝠永夜·血月",
+      "card_type": "atk",
+      "match_keywords": [
+        "洛茜娅",
+        "德古拉",
+        "血蝠永夜真经",
+        "绯翼血影",
+        "血月吊坠",
+        "吸血大法",
+        "血月降临"
+      ]
+    },
+    "anjinhongshan": {
+      "file": "char/anjinhongshan.webp",
+      "owner": "霓虹",
+      "sample_name": "暗金红扇·赤霞",
+      "card_type": "atk",
+      "match_keywords": [
+        "霓虹",
+        "暗金红扇",
+        "赤霞满天",
+        "星垂步"
+      ]
+    },
+    "shanhetu": {
+      "file": "char/shanhetu.webp",
+      "owner": "梦琉璃",
+      "sample_name": "山河图·琉璃盏",
+      "card_type": "def",
+      "match_keywords": [
+        "梦琉璃",
+        "山河画卷图",
+        "彩光琉璃盏",
+        "诗意决"
+      ]
+    },
+    "sikuai": {
+      "file": "char/sikuai.webp",
+      "owner": "祁谣",
+      "sample_name": "丝傀影戏",
+      "card_type": "util",
+      "match_keywords": [
+        "祁谣",
+        "丝傀影戏",
+        "来无影,去无踪",
+        "诚诚然,皆虚妄"
+      ]
+    },
+    "heiguan": {
+      "file": "char/heiguan.webp",
+      "owner": "贞贞子",
+      "sample_name": "百口黑棺",
+      "card_type": "atk",
+      "match_keywords": [
+        "贞贞子",
+        "百口黑棺"
+      ]
+    },
+    "bihuoqianbi": {
+      "file": "char/bihuoqianbi.webp",
+      "owner": "马桦彤",
+      "sample_name": "避祸钱·扬反尘",
+      "card_type": "def",
+      "match_keywords": [
+        "马桦彤",
+        "避祸钱币",
+        "扬反拂尘",
+        "QQ企鹅"
+      ]
+    },
+    "shizishencai": {
+      "file": "char/shizishencai.webp",
+      "owner": "赛琳·雅威",
+      "sample_name": "十字神裁·暖阳",
+      "card_type": "util",
+      "match_keywords": [
+        "赛琳",
+        "雅威",
+        "十字神裁",
+        "暖阳治愈",
+        "缓步轻摇"
+      ]
+    },
+    "donglizhong": {
+      "file": "char/donglizhong.webp",
+      "owner": "容若水",
+      "sample_name": "东离钟·碧游旗",
+      "card_type": "def",
+      "match_keywords": [
+        "容若水",
+        "东离钟",
+        "碧游旗",
+        "戏水人间",
+        "海天一线",
+        "沧磐沉汐诀"
+      ]
+    },
+    "youlongqiang": {
+      "file": "char/youlongqiang.webp",
+      "owner": "林橦",
+      "sample_name": "游龙破军枪",
+      "card_type": "atk",
+      "match_keywords": [
+        "林橦",
+        "游龙功",
+        "长枪"
+      ]
+    },
+    "suohunqingsi": {
+      "file": "char/suohunqingsi.webp",
+      "owner": "红尘道宫",
+      "sample_name": "锁魂情丝·万象",
+      "card_type": "util",
+      "match_keywords": [
+        "殷红绡",
+        "柳含烟",
+        "花弄影",
+        "苏微栀",
+        "锁魂情丝",
+        "红尘万象",
+        "七情噬心咒",
+        "醉生梦死",
+        "合欢灵印"
+      ]
+    },
+    "tianqingyijian": {
+      "file": "char/tianqingyijian.webp",
+      "owner": "三尺不平",
+      "sample_name": "天倾一剑·众生",
+      "card_type": "atk",
+      "match_keywords": [
+        "谢无咎",
+        "石不归",
+        "燕十三",
+        "天倾一剑",
+        "无咎剑意",
+        "厚土不动剑",
+        "山河偿命",
+        "一线生死",
+        "众生皆剑"
+      ]
+    },
+    "guixujimie": {
+      "file": "char/guixujimie.webp",
+      "owner": "归墟教",
+      "sample_name": "归墟寂灭·断因",
+      "card_type": "atk",
+      "match_keywords": [
+        "玄灭",
+        "顾长夜",
+        "白无常",
+        "归墟寂灭诀",
+        "寂灭剑诀",
+        "断因",
+        "众生渡化"
+      ]
+    },
+    "fange": {
+      "file": "char/fange.webp",
+      "owner": "代号·信",
+      "sample_name": "凡人的挽歌",
+      "card_type": "atk",
+      "match_keywords": [
+        "代号-信",
+        "信",
+        "凡人的挽歌",
+        "兵王之王",
+        "导弹",
+        "战机"
+      ]
+    },
+    "tisi_jinchan": {
+      "file": "char/tisi_jinchan.webp",
+      "owner": "付血红",
+      "sample_name": "替死金蝉",
+      "card_type": "def",
+      "match_keywords": [
+        "付血红",
+        "替死金蝉"
+      ]
+    },
+    "wanchong": {
+      "file": "char/wanchong.webp",
+      "owner": "万虫天尊",
+      "sample_name": "万虫之母·时虫",
+      "card_type": "util",
+      "match_keywords": [
+        "万虫天尊",
+        "誓蛊虫印",
+        "万虫之母",
+        "时间蠕虫"
+      ]
+    },
+    "kuijing": {
+      "file": "char/kuijing.webp",
+      "owner": "灵玉天尊",
+      "sample_name": "窥天镜·信愿法",
+      "card_type": "util",
+      "match_keywords": [
+        "灵玉天尊",
+        "窥镜之术",
+        "三十六天罡密法",
+        "信愿大法"
+      ]
+    },
+    "gujie": {
+      "file": "char/gujie.webp",
+      "owner": "萧三",
+      "sample_name": "骨戒·四象魔将",
+      "card_type": "atk",
+      "match_keywords": [
+        "萧三",
+        "骨戒",
+        "承元子",
+        "四大魔将"
+      ]
+    },
+    "yanjia_kui": {
+      "file": "char/yanjia_kui.webp",
+      "owner": "颜家傀首",
+      "sample_name": "金丝傀·紫毒傀",
+      "card_type": "def",
+      "match_keywords": [
+        "颜摄",
+        "颜星奇",
+        "颜黑",
+        "金丝傀",
+        "负甲傀",
+        "追踪傀",
+        "介子傀",
+        "千丝傀",
+        "毒傀"
+      ]
+    }
+  },
+  "special": {
+    "heitian": {
+      "file": "special/heitian.webp",
+      "owner": "李沐子·李玄子",
+      "sample_name": "神器·黑天",
+      "card_type": "atk",
+      "match_keywords": [
+        "黑天",
+        "李沐子",
+        "李汐子",
+        "李玄子",
+        "黑夜七奇技"
+      ]
+    },
+    "huntianzhu": {
+      "file": "special/huntianzhu.webp",
+      "owner": "上古神器",
+      "sample_name": "神器·混天珠",
+      "card_type": "def",
+      "match_keywords": [
+        "混天珠",
+        "三层空间",
+        "洞天"
+      ]
+    },
+    "dameng": {
+      "file": "special/dameng.webp",
+      "owner": "蓬莱岛·扶摇子",
+      "sample_name": "大梦千秋",
+      "card_type": "util",
+      "match_keywords": [
+        "大梦千秋",
+        "蓬莱岛",
+        "扶摇子",
+        "蓬莱长生卷"
+      ]
+    },
+    "anlingzhou": {
+      "file": "special/anlingzhou.webp",
+      "owner": "夜色祖地·李玄子",
+      "sample_name": "极夜暗灵咒",
+      "card_type": "atk",
+      "match_keywords": [
+        "暗灵咒",
+        "极夜暗灵咒",
+        "夜色祖地",
+        "湮灭光束"
+      ]
+    },
+    "zaohua": {
+      "file": "special/zaohua.webp",
+      "owner": "传世神典",
+      "sample_name": "造化铸神诀",
+      "card_type": "util",
+      "match_keywords": [
+        "造化",
+        "铸神",
+        "重塑"
+      ]
+    },
+    "suizhan": {
+      "file": "special/suizhan.webp",
+      "owner": "绝剑天尊",
+      "sample_name": "岁斩·溯命",
+      "card_type": "atk",
+      "match_keywords": [
+        "岁斩",
+        "溯命",
+        "时渊剑",
+        "绝剑天尊"
+      ]
+    },
+    "chaos": {
+      "file": "special/chaos.webp",
+      "owner": "神级灵根",
+      "sample_name": "太初混沌劫",
+      "card_type": "atk",
+      "match_keywords": [
+        "混沌",
+        "太初",
+        "神级"
+      ]
+    },
+    "spacetime": {
+      "file": "special/spacetime.webp",
+      "owner": "神级灵根",
+      "sample_name": "星穹断时录",
+      "card_type": "util",
+      "match_keywords": [
+        "时空",
+        "定身",
+        "额外回合"
+      ]
+    },
+    "reincarnation": {
+      "file": "special/reincarnation.webp",
+      "owner": "神级灵根",
+      "sample_name": "六道因果莲",
+      "card_type": "util",
+      "match_keywords": [
+        "轮回",
+        "因果",
+        "命轨"
+      ]
+    },
+    "light": {
+      "file": "special/light.webp",
+      "owner": "天道·光系",
+      "sample_name": "九霄金乌剑阵",
+      "card_type": "atk",
+      "match_keywords": [
+        "光",
+        "神威",
+        "天道",
+        "剑阵"
+      ]
+    },
+    "dark": {
+      "file": "special/dark.webp",
+      "owner": "黑夜天尊·禁术",
+      "sample_name": "幽冥噬魂龙",
+      "card_type": "atk",
+      "match_keywords": [
+        "暗",
+        "幽冥",
+        "黑洞领域",
+        "禁法"
+      ]
+    },
+    "burst_pill": {
+      "file": "special/burst_pill.webp",
+      "owner": "药神谷·丹炉",
+      "sample_name": "焚天破境丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "暴元",
+        "破境",
+        "管其言",
+        "药神谷",
+        "丹鼎"
+      ]
+    }
+  },
+  "common": {
+    "sword": {
+      "file": "common/sword.webp",
+      "owner": "通用·剑修",
+      "sample_name": "太虚剑罡",
+      "card_type": "atk",
+      "match_keywords": [
+        "攻伐",
+        "金",
+        "剑",
+        "玉虚宫",
+        "清素素",
+        "剑动九洲"
+      ]
+    },
+    "thunder": {
+      "file": "common/thunder.webp",
+      "owner": "通用·雷法",
+      "sample_name": "惊蛰引雷诀",
+      "card_type": "atk",
+      "match_keywords": [
+        "攻伐",
+        "雷",
+        "麻痹",
+        "电流星陨",
+        "洛牙"
+      ]
+    },
+    "fire": {
+      "file": "common/fire.webp",
+      "owner": "通用·火系",
+      "sample_name": "焚天朱雀印",
+      "card_type": "atk",
+      "match_keywords": [
+        "攻伐",
+        "火",
+        "灼烧",
+        "火凤诀",
+        "林琅月",
+        "凤瑶"
+      ]
+    },
+    "ice": {
+      "file": "common/ice.webp",
+      "owner": "通用·冰水",
+      "sample_name": "玄冰碎玉枪",
+      "card_type": "atk",
+      "match_keywords": [
+        "攻伐",
+        "冰",
+        "水",
+        "冰封",
+        "萧冰",
+        "玄真仙人",
+        "融念法决"
+      ]
+    },
+    "shield": {
+      "file": "common/shield.webp",
+      "owner": "通用·护体",
+      "sample_name": "玄武镇岳印",
+      "card_type": "def",
+      "match_keywords": [
+        "护体",
+        "土",
+        "护盾",
+        "玄龟老人",
+        "撼山挪移诀"
+      ]
+    },
+    "wood": {
+      "file": "common/wood.webp",
+      "owner": "通用·木系",
+      "sample_name": "青木长生诀",
+      "card_type": "def",
+      "match_keywords": [
+        "护体",
+        "木",
+        "回血",
+        "林暮雪",
+        "白芊芊"
+      ]
+    },
+    "wind": {
+      "file": "common/wind.webp",
+      "owner": "通用·身法",
+      "sample_name": "青莲步虚诀",
+      "card_type": "util",
+      "match_keywords": [
+        "身法",
+        "风",
+        "闪避",
+        "化影步",
+        "陈可",
+        "扶摇而上"
+      ]
+    },
+    "spirit": {
+      "file": "common/spirit.webp",
+      "owner": "通用·神识",
+      "sample_name": "镇魂天音钟",
+      "card_type": "util",
+      "match_keywords": [
+        "神识",
+        "摄魂",
+        "澜漪",
+        "天籁之音",
+        "天族窥探术"
+      ]
+    },
+    "artifact": {
+      "file": "common/artifact.webp",
+      "owner": "通用·御器",
+      "sample_name": "玲珑镇妖塔",
+      "card_type": "util",
+      "match_keywords": [
+        "御器",
+        "法宝",
+        "控物术",
+        "天威塔"
+      ]
+    },
+    "blood": {
+      "file": "common/blood.webp",
+      "owner": "通用·燃血",
+      "sample_name": "血煞焚元斩",
+      "card_type": "atk",
+      "match_keywords": [
+        "燃血",
+        "狂暴",
+        "吸血",
+        "血屠",
+        "罗刹女"
+      ]
+    },
+    "talisman": {
+      "file": "common/talisman.webp",
+      "owner": "通用·符阵",
+      "sample_name": "天罡镇魔符",
+      "card_type": "util",
+      "match_keywords": [
+        "辅助",
+        "符箓",
+        "张薇",
+        "龙虎山",
+        "万法天尊"
+      ]
+    },
+    "pill": {
+      "file": "common/pill.webp",
+      "owner": "通用·丹药",
+      "sample_name": "九转还魂丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "丹药",
+        "疗伤",
+        "回灵",
+        "清心",
+        "清神晓"
+      ]
+    }
+  },
+  "genre": {
+    "martial": {
+      "file": "genre/martial.webp",
+      "owner": "体裁·近战",
+      "sample_name": "太极破镇爆",
+      "card_type": "atk",
+      "match_keywords": [
+        "近战",
+        "夜素华",
+        "太极破镇爆",
+        "太极排云掌",
+        "曲染"
+      ]
+    },
+    "gunfight": {
+      "file": "genre/gunfight.webp",
+      "owner": "体裁·枪巷",
+      "sample_name": "符纹破甲狙",
+      "card_type": "atk",
+      "match_keywords": [
+        "枪战",
+        "巷战",
+        "狙击",
+        "热武器",
+        "掩体"
+      ]
+    },
+    "chase": {
+      "file": "genre/chase.webp",
+      "owner": "体裁·车战",
+      "sample_name": "雷符极速漂",
+      "card_type": "util",
+      "match_keywords": [
+        "车战",
+        "追逐",
+        "闪避",
+        "脱离"
+      ]
+    },
+    "naval": {
+      "file": "genre/naval.webp",
+      "owner": "体裁·海战",
+      "sample_name": "沧溟碧游阵",
+      "card_type": "def",
+      "match_keywords": [
+        "海战",
+        "碧游宫",
+        "狂澜气海流",
+        "水域",
+        "楼船"
+      ]
+    },
+    "cyber": {
+      "file": "genre/cyber.webp",
+      "owner": "体裁·网战",
+      "sample_name": "八卦破壁术",
+      "card_type": "util",
+      "match_keywords": [
+        "网战",
+        "神识交锋",
+        "灵信系统",
+        "须弥山洞府",
+        "信息战"
+      ]
+    },
+    "army": {
+      "file": "genre/army.webp",
+      "owner": "体裁·战阵",
+      "sample_name": "千军破阵令",
+      "card_type": "atk",
+      "match_keywords": [
+        "战阵",
+        "沙场",
+        "群体",
+        "合击",
+        "士气"
+      ]
+    }
+  },
+  "status": {
+    "dandu": {
+      "file": "status/dandu.webp",
+      "owner": "负面·丹毒",
+      "sample_name": "丹毒攻心",
+      "card_type": "curse",
+      "match_keywords": [
+        "丹毒",
+        "丹毒攻心",
+        "药燥"
+      ]
+    },
+    "zouhuorumo": {
+      "file": "status/zouhuorumo.webp",
+      "owner": "负面·道心",
+      "sample_name": "走火入魔",
+      "card_type": "curse",
+      "match_keywords": [
+        "走火入魔",
+        "道心归零",
+        "心魔"
+      ]
+    },
+    "tiandu": {
+      "file": "status/tiandu.webp",
+      "owner": "负面·因果",
+      "sample_name": "天妒·因果劫",
+      "card_type": "curse",
+      "match_keywords": [
+        "天妒之才",
+        "因果反噬",
+        "气运被压制"
+      ]
+    },
+    "mingdong": {
+      "file": "status/mingdong.webp",
+      "owner": "负面·寒症",
+      "sample_name": "冥冻寒症",
+      "card_type": "curse",
+      "match_keywords": [
+        "冥冻症",
+        "墨幽兰",
+        "极寒侵蚀"
+      ]
+    },
+    "lingli_kujie": {
+      "file": "status/lingli_kujie.webp",
+      "owner": "负面·枯竭",
+      "sample_name": "灵枯·器损",
+      "card_type": "curse",
+      "match_keywords": [
+        "灵力枯竭",
+        "已损毁",
+        "器物损毁"
+      ]
+    }
+  },
+  "tactic": {
+    "tuna": {
+      "file": "tactic/tuna.webp",
+      "owner": "战术·调息",
+      "sample_name": "吐纳调息",
+      "card_type": "util",
+      "match_keywords": [
+        "吐纳",
+        "调息",
+        "回灵",
+        "打坐"
+      ]
+    },
+    "quantui": {
+      "file": "tactic/quantui.webp",
+      "owner": "战术·威压",
+      "sample_name": "喝止·劝退",
+      "card_type": "util",
+      "match_keywords": [
+        "劝退",
+        "喝止",
+        "威压",
+        "交涉"
+      ]
+    },
+    "yuanhu": {
+      "file": "tactic/yuanhu.webp",
+      "owner": "战术·援护",
+      "sample_name": "横剑援护",
+      "card_type": "def",
+      "match_keywords": [
+        "援护",
+        "格挡",
+        "护卫",
+        "招架"
+      ]
+    },
+    "cheli": {
+      "file": "tactic/cheli.webp",
+      "owner": "战术·撤离",
+      "sample_name": "御剑遁走",
+      "card_type": "util",
+      "match_keywords": [
+        "撤离",
+        "脱离",
+        "遁走",
+        "空战"
+      ]
+    }
+  },
+  "pet": {
+    "maodie": {
+      "file": "pet/maodie.webp",
+      "owner": "彩蛋·圆头耄耋",
+      "sample_name": "耄耋·哈气震慑",
+      "card_type": "pet",
+      "match_keywords": [
+        "圆头耄耋",
+        "奶龙",
+        "猫",
+        "哈气",
+        "气氛组"
+      ]
+    },
+    "lingyuan": {
+      "file": "pet/lingyuan.webp",
+      "owner": "助战·泠鸢",
+      "sample_name": "天傀·泠鸢助阵",
+      "card_type": "pet",
+      "match_keywords": [
+        "泠鸢",
+        "天级傀儡",
+        "极品傀儡"
+      ]
+    },
+    "baihu": {
+      "file": "pet/baihu.webp",
+      "owner": "灵宠·狐与嘟嘟",
+      "sample_name": "青丘灵狐·嘟嘟",
+      "card_type": "pet",
+      "match_keywords": [
+        "白凝霜",
+        "青丘白狐",
+        "灵兽嘟嘟",
+        "姬晓晓",
+        "白原仙君"
+      ]
+    }
+  }
+}
