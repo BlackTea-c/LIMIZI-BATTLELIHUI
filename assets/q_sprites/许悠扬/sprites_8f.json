@@ -1,0 +1,55 @@
+{
+  "character": "许悠扬",
+  "realm": "出窍中期",
+  "weapon": "青玉玄铁长剑",
+  "atlas": "sprites_8f.webp",
+  "width": 2048,
+  "height": 256,
+  "cols": 8,
+  "rows": 1,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "vramMB": 2.0,
+  "frames": [
+    {
+      "index": 0,
+      "key": "idle",
+      "label": "待机"
+    },
+    {
+      "index": 1,
+      "key": "windup",
+      "label": "蓄力"
+    },
+    {
+      "index": 2,
+      "key": "attack",
+      "label": "攻击"
+    },
+    {
+      "index": 3,
+      "key": "hurt",
+      "label": "受击"
+    },
+    {
+      "index": 4,
+      "key": "guard",
+      "label": "防御格挡"
+    },
+    {
+      "index": 5,
+      "key": "dodge",
+      "label": "闪避后撤"
+    },
+    {
+      "index": 6,
+      "key": "victory",
+      "label": "胜利"
+    },
+    {
+      "index": 7,
+      "key": "defeat",
+      "label": "战败倒地"
+    }
+  ]
+}
