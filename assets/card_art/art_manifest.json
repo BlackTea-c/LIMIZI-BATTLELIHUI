@@ -1,7 +1,7 @@
 {
-  "version": "4.3-categorized",
+  "version": "5.0-full-88",
   "layout": "card_art/<category>/<key>.webp",
-  "total_assets": 70,
+  "total_assets": 88,
   "ui": {
     "card_back": "ui/card_back.webp"
   },
@@ -862,5 +862,238 @@
         "白原仙君"
       ]
     }
+  },
+  "pill": {
+    "fan_crude": {
+      "file": "pill/fan_crude.webp",
+      "owner": "丹药·凡/下品",
+      "sample_name": "凡品粗制草药丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "凡品",
+        "下品",
+        "劣质",
+        "粗丹"
+      ]
+    },
+    "liaoshang": {
+      "file": "pill/liaoshang.webp",
+      "owner": "丹药·疗伤",
+      "sample_name": "碧玉回春疗伤丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "疗伤",
+        "回春",
+        "愈合",
+        "疗愈"
+      ]
+    },
+    "huiling": {
+      "file": "pill/huiling.webp",
+      "owner": "丹药·回灵",
+      "sample_name": "星辉聚灵回灵丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "回灵",
+        "聚灵",
+        "灵泉",
+        "补灵"
+      ]
+    },
+    "yunshen": {
+      "file": "pill/yunshen.webp",
+      "owner": "丹药·蕴神",
+      "sample_name": "紫莲蕴神养魂丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "蕴神",
+        "养魂",
+        "神识",
+        "安神"
+      ]
+    },
+    "baoyuan_mid": {
+      "file": "pill/baoyuan_mid.webp",
+      "owner": "丹药·暴元",
+      "sample_name": "虎狼赤炎暴元丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "暴元",
+        "狂暴",
+        "虎狼",
+        "燃战"
+      ]
+    },
+    "huti": {
+      "file": "pill/huti.webp",
+      "owner": "丹药·护体",
+      "sample_name": "玄甲金刚护体丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "护体",
+        "金刚",
+        "固元",
+        "铁壁"
+      ]
+    },
+    "qingxin": {
+      "file": "pill/qingxin.webp",
+      "owner": "丹药·清心",
+      "sample_name": "寒玉冰心解毒丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "清心",
+        "解毒",
+        "净丹毒",
+        "驱散"
+      ]
+    },
+    "shenxing": {
+      "file": "pill/shenxing.webp",
+      "owner": "丹药·神行",
+      "sample_name": "青羽御风神行丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "神行",
+        "疾行",
+        "轻身",
+        "御风"
+      ]
+    },
+    "qixue": {
+      "file": "pill/qixue.webp",
+      "owner": "丹药·气血",
+      "sample_name": "龙血培元气血丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "气血",
+        "精血",
+        "龙血",
+        "培元"
+      ]
+    },
+    "huiyuan": {
+      "file": "pill/huiyuan.webp",
+      "owner": "丹药·回元",
+      "sample_name": "三花聚顶回元丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "回元",
+        "三花",
+        "全回复",
+        "归元丹"
+      ]
+    },
+    "pojing": {
+      "file": "pill/pojing.webp",
+      "owner": "丹药·破境",
+      "sample_name": "九环筑基破境丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "破境",
+        "筑基丹",
+        "结丹",
+        "化婴"
+      ]
+    },
+    "xian_supreme": {
+      "file": "pill/xian_supreme.webp",
+      "owner": "丹药·极/仙/神",
+      "sample_name": "龙凤满纹极品仙丹",
+      "card_type": "pill",
+      "match_keywords": [
+        "极品",
+        "仙品",
+        "神品",
+        "满丹纹",
+        "九转"
+      ]
+    }
+  },
+  "command": {
+    "junling_charge": {
+      "file": "command/junling_charge.webp",
+      "owner": "军令·攻伐",
+      "sample_name": "虎符·三军冲锋令",
+      "card_type": "atk",
+      "match_keywords": [
+        "军令",
+        "冲锋",
+        "齐射",
+        "全军突击"
+      ]
+    },
+    "junling_defend": {
+      "file": "command/junling_defend.webp",
+      "owner": "军令·结阵",
+      "sample_name": "兵符·玄甲盾墙令",
+      "card_type": "def",
+      "match_keywords": [
+        "军令",
+        "结阵",
+        "固守",
+        "盾墙"
+      ]
+    }
+  },
+  "fate": {
+    "qiyun_active": {
+      "file": "fate/qiyun_active.webp",
+      "owner": "气运·主动",
+      "sample_name": "紫微天命加身",
+      "card_type": "util",
+      "match_keywords": [
+        "气运",
+        "天命",
+        "福缘",
+        "逆天改命"
+      ]
+    }
+  },
+  "gear": {
+    "armor_robe": {
+      "file": "gear/armor_robe.webp",
+      "owner": "器物·护具",
+      "sample_name": "玄纹护道法衣",
+      "card_type": "def",
+      "match_keywords": [
+        "护具",
+        "法衣",
+        "道袍",
+        "护甲",
+        "玄甲"
+      ]
+    },
+    "bow_arrow": {
+      "file": "gear/bow_arrow.webp",
+      "owner": "器物·远程",
+      "sample_name": "落日追魂灵弓",
+      "card_type": "atk",
+      "match_keywords": [
+        "弓",
+        "箭",
+        "远程兵器",
+        "落日",
+        "穿云"
+      ]
+    },
+    "qin_flute": {
+      "file": "gear/qin_flute.webp",
+      "owner": "器物·音律",
+      "sample_name": "焦尾七弦灵琴",
+      "card_type": "util",
+      "match_keywords": [
+        "琴",
+        "笛",
+        "箫",
+        "音波",
+        "音律法宝"
+      ]
+    }
+  },
+  "pill_routing_rule": {
+    "priority_1_low_grade": "品质为 凡品/下品 时优先使用 pill/fan_crude.webp（直观呈现粗制与丹毒风险）",
+    "priority_2_supreme_grade": "品质为 仙品/神品 或 极品疗伤 时使用 pill/xian_supreme.webp（暴元仙丹用 special/burst_pill.webp）",
+    "priority_3_by_kind": "其余品质按 PILL_KINDS（疗伤/回灵/蕴神/暴元/护体/清心/神行/气血/回元/破境）精准对应 pill/<kind>.webp"
   }
 }
