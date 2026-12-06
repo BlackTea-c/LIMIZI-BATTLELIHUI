@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.4",
   "baseUrl": "https://cdn.jsdelivr.net/gh/BlackTea-c/LIMIZI-BATTLELIHUI@main/assets/q_sprites/",
   "cdnFallback": "https://raw.githubusercontent.com/BlackTea-c/LIMIZI-BATTLELIHUI/main/assets/q_sprites/",
   "aliases": {
@@ -7565,6 +7565,1949 @@
           "loop": false,
           "pingpong": false,
           "holdLast": true
+        }
+      }
+    },
+    "东方曼": {
+      "file": "东方曼/sprites_8f.webp",
+      "sizeKB": 127.2,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "凌寒竹": {
+      "file": "凌寒竹/sprites_8f.webp",
+      "sizeKB": 158.2,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "天地游": {
+      "file": "天地游/sprites_8f.webp",
+      "sizeKB": 154.9,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "姬璇": {
+      "file": "姬璇/sprites_8f.webp",
+      "sizeKB": 154.1,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "孟嫦": {
+      "file": "孟嫦/sprites_8f.webp",
+      "sizeKB": 149.2,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "幻千花": {
+      "file": "幻千花/sprites_8f.webp",
+      "sizeKB": 139.9,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "无梦": {
+      "file": "无梦/sprites_8f.webp",
+      "sizeKB": 127.4,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "万泠泠": {
+      "file": "万泠泠/sprites_8f.webp",
+      "sizeKB": 129.9,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "宁寒淇": {
+      "file": "宁寒淇/sprites_8f.webp",
+      "sizeKB": 151.5,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "彩绫": {
+      "file": "彩绫/sprites_8f.webp",
+      "sizeKB": 140.1,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "景菀青": {
+      "file": "景菀青/sprites_8f.webp",
+      "sizeKB": 152.8,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "杨宁": {
+      "file": "杨宁/sprites_8f.webp",
+      "sizeKB": 108.1,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "柳千枝": {
+      "file": "柳千枝/sprites_8f.webp",
+      "sizeKB": 149.5,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "段敏": {
+      "file": "段敏/sprites_8f.webp",
+      "sizeKB": 145.7,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "燕晴雯": {
+      "file": "燕晴雯/sprites_8f.webp",
+      "sizeKB": 107.8,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "燕言非": {
+      "file": "燕言非/sprites_8f.webp",
+      "sizeKB": 140.4,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "王芸": {
+      "file": "王芸/sprites_8f.webp",
+      "sizeKB": 130.1,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "白鹿君": {
+      "file": "白鹿君/sprites_8f.webp",
+      "sizeKB": 134.2,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "秋白童姥": {
+      "file": "秋白童姥/sprites_8f.webp",
+      "sizeKB": 163.8,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "童千羽": {
+      "file": "童千羽/sprites_8f.webp",
+      "sizeKB": 170.4,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "童悠悠": {
+      "file": "童悠悠/sprites_8f.webp",
+      "sizeKB": 129.9,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "良玉": {
+      "file": "良玉/sprites_8f.webp",
+      "sizeKB": 135.6,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "花容": {
+      "file": "花容/sprites_8f.webp",
+      "sizeKB": 131.6,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "苗素心": {
+      "file": "苗素心/sprites_8f.webp",
+      "sizeKB": 143.6,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "谢蘅月": {
+      "file": "谢蘅月/sprites_8f.webp",
+      "sizeKB": 141.6,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "酒中醉": {
+      "file": "酒中醉/sprites_8f.webp",
+      "sizeKB": 140.1,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "金满穗": {
+      "file": "金满穗/sprites_8f.webp",
+      "sizeKB": 127.9,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "雷砚卿": {
+      "file": "雷砚卿/sprites_8f.webp",
+      "sizeKB": 142.9,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        }
+      }
+    },
+    "项流影": {
+      "file": "项流影/sprites_8f.webp",
+      "sizeKB": 113.4,
+      "cols": 8,
+      "rows": 1,
+      "frameWidth": 256,
+      "frameHeight": 256,
+      "vramMB": 2,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "windup": {
+          "start": 1,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "attack": {
+          "start": 2,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "hurt": {
+          "start": 3,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 4,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 5,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 6,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
+        },
+        "defeat": {
+          "start": 7,
+          "count": 1,
+          "fps": 1,
+          "loop": true,
+          "pingpong": false
         }
       }
     }
