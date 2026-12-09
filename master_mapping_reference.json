@@ -1,0 +1,1833 @@
+{
+  "project": "尘世命轨 SillyTavern V3 战斗卡牌美术统一重绘（二次元影之诗风）",
+  "repo_target": "BlackTea-c/LIMIZI-BATTLELIHUI",
+  "total_cards": 182,
+  "total_fg_breakout": 46,
+  "total_webp_files": 228,
+  "files": [
+    {
+      "path": "assets/card_art/arch/du_fenxin.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/du_huayu.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/du_wangu.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/du_yehuo.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/fa_juling.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/fa_tianlei.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/fa_tuna.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/fa_xingyun.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/fu_jibi.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/fu_qiming.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/fu_wanfu.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/fu_zongshi.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/jian_liuguang.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/jian_wanjian.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/jian_xin.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/jian_zongheng.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/qm_bazhen.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/qm_huanghe.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/qm_pozhao.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/qm_zhiren.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/ti_dunji.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/ti_fatian.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/ti_mingwang.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/ti_zhongbi.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/xue_chouxin.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/xue_kuangzhan.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/xue_mogong.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/arch/xue_xiuluo.webp",
+      "batch": "anime_batch1a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/base/dingshen.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/base/faxiang.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/base/gangqi.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/base/guiyuan.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/base/hedao.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/base/huti.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/base/jiehuo.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/base/juling.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/base/juqiji.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/base/poxu.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/base/shenzhao.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/base/shewu.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/bond/bailujun_bond.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/bond/duanmin_bond.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/bond/huarong_bond.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/bond/jingwanqing_bond.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/bond/leiyanqing_bond.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/bond/limuzi_bond.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/anjinhongshan.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/bihuoqianbi.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/bingyuxie.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/donglizhong.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/duyanzhenlong.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/fange.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/guixujimie.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/gujie.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/heiguan.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/kuijing.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/shanhetu.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/shizishencai.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/sikuai.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/suohunqingsi.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/tanlangci.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/tianqingyijian.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/tisi_jinchan.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/wanchong.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/xuefuyongye.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/yanjia_kui.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/yinyuanjing.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/youlongqiang.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/yuhuobian.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/char/ziyouhudie.webp",
+      "batch": "anime_batch4d",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/command/junling_charge.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/command/junling_defend.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/command/junling_rally.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/common/artifact.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/common/blood.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/common/fire.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/common/ice.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/common/pill.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/common/shield.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/common/spirit.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/common/sword.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/common/talisman.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/common/thunder.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/common/wind.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/common/wood.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/chaos_chupan.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/chaos_tunshi.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/chaos_tuntian.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/karma_daozhi.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/karma_qiansi.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/karma_qingsuan.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/sam_lunhui.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/sam_mieshilun.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/sam_wangsheng.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/taichu_daoyuan.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/taichu_jimie.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/taichu_lingxi.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/time_wuju.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/time_xingchen.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/div/time_zhejie.webp",
+      "batch": "anime_batch1b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fate/qiyun_active.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/bailujun_bond_fg.webp",
+      "batch": "anime_batch2",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/canglanfuhai_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/chaos_chupan_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/chaos_tunshi_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/chaos_tuntian_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/chiyanfentian_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/dadaozhenya_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/darixuntian_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/du_wangu_fg.webp",
+      "batch": "anime_batch1a",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/duanmin_bond_fg.webp",
+      "batch": "anime_batch2",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/duanyin_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/fa_tianlei_fg.webp",
+      "batch": "anime_batch1a",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/fa_xingyun_fg.webp",
+      "batch": "anime_batch1a",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/fu_wanfu_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/guixu_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/huarong_bond_fg.webp",
+      "batch": "anime_batch2",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/jian_wanjian_fg.webp",
+      "batch": "anime_batch1a",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/jingwanqing_bond_fg.webp",
+      "batch": "anime_batch2",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/jiuxiaoshenlei_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/jiuyoushihun_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/karma_daozhi_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/karma_qiansi_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/karma_qingsuan_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/leiyanqing_bond_fg.webp",
+      "batch": "anime_batch2",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/limuzi_bond_fg.webp",
+      "batch": "anime_batch2",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/lunzhuan_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/qingmuchangsheng_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/qm_huanghe_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/sam_lunhui_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/sam_mieshilun_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/sam_wangsheng_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/shanyuezhenyue_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/shenfa_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/suodichengcun_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/taichu_daoyuan_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/taichu_jimie_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/taichu_lingxi_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/ti_fatian_fg.webp",
+      "batch": "anime_batch1a",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/time_wuju_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/time_xingchen_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/time_zhejie_fg.webp",
+      "batch": "anime_batch1b",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/xian_supreme_fg.webp",
+      "batch": "anime_batch4a",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/xuanbingjueyu_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/xue_xiuluo_fg.webp",
+      "batch": "anime_batch1a",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/yufengjiuwanli_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/fg/zhichi_fg.webp",
+      "batch": "anime_batch3",
+      "layer": "foreground_breakout",
+      "dimensions": "600x800",
+      "format": "RGBA WebP q88",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/field/guiling.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/field/leiyu.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/field/lingmai.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/field/nongwu.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/field/shuiyu.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/gear/armor_robe.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/gear/bow_arrow.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/gear/qin_flute.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/genre/air.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/genre/army.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/genre/chase.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/genre/cyber.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/genre/gunfight.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/genre/martial.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/genre/naval.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pet/baihu.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pet/lingyuan.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pet/maodie.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pill/baoyuan_mid.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pill/fan_crude.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pill/huiling.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pill/huiyuan.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pill/huti.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pill/liaoshang.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pill/pojing.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pill/qingxin.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pill/qixue.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pill/shenxing.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pill/xian_supreme.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/pill/yunshen.webp",
+      "batch": "anime_batch4a",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/canglanfuhai.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/chiyanfentian.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/chunrong.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/dadaozhenya.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/darixuntian.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/duanjin.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/duanyin.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/dunxing.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/fengxi.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/guixu.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/houbi.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/jiuxiaoshenlei.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/jiuyoushihun.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/liaoyuan.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/lunzhuan.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/qingmuchangsheng.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/shanyuezhenyue.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/shenfa.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/shiying.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/suodichengcun.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/xuanbingjueyu.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/yaoling.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/yinlei.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/yufengjiuwanli.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/zhichi.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/root/zhuoliu.webp",
+      "batch": "anime_batch3",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/special/anlingzhou.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/special/burst_pill.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/special/chaos.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/special/dameng.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/special/dark.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/special/heitian.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/special/huntianzhu.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/special/light.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/special/reincarnation.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/special/spacetime.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/special/suizhan.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/special/zaohua.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/status/dandu.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/status/lingli_kujie.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/status/mingdong.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/status/tiandu.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/status/zouhuorumo.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/tactic/cheli.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/tactic/quantui.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/tactic/tuna.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/tactic/yuanhu.webp",
+      "batch": "anime_batch4b",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/token/hu_fu.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/token/huo_fu.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/token/lei_fu.webp",
+      "batch": "anime_batch2",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    },
+    {
+      "path": "assets/card_art/ui/card_back.webp",
+      "batch": "anime_batch4c",
+      "layer": "main_full_art",
+      "dimensions": "600x800",
+      "format": "RGB WebP q84",
+      "style": "Shadowverse x Worldbook Anime TCG"
+    }
+  ]
+}
