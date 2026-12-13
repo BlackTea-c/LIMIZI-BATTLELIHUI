@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "baseUrl": "https://raw.githubusercontent.com/BlackTea-c/LIMIZI-BATTLELIHUI/main/assets/q_sprites/",
   "cdnFallback": "https://cdn.jsdelivr.net/gh/BlackTea-c/LIMIZI-BATTLELIHUI@main/assets/q_sprites/",
   "aliases": {
@@ -67,7 +67,22 @@
     "女主": "主角_女",
     "主角女": "主角_女",
     "user_f": "主角_女",
-    "player_f": "主角_女"
+    "player_f": "主角_女",
+    "男主_时空": "主角_男_时空",
+    "男主_因果": "主角_男_因果",
+    "男主_混沌": "主角_男_混沌",
+    "男主_轮回": "主角_男_轮回",
+    "男主_太初": "主角_男_太初",
+    "女主_时空": "主角_女_时空",
+    "女主_因果": "主角_女_因果",
+    "女主_混沌": "主角_女_混沌",
+    "女主_轮回": "主角_女_轮回",
+    "女主_太初": "主角_女_太初",
+    "女主角_时空": "主角_女_时空",
+    "女主角_因果": "主角_女_因果",
+    "女主角_混沌": "主角_女_混沌",
+    "女主角_轮回": "主角_女_轮回",
+    "女主角_太初": "主角_女_太初"
   },
   "characters": {
     "李沐子": {
@@ -11002,7 +11017,36 @@
       "时空": "主角_男_时空",
       "因果": "主角_男_因果",
       "混沌": "主角_男_混沌",
-      "轮回": "主角_男_轮回"
+      "轮回": "主角_男_轮回",
+      "太初": "主角_男_太初"
+    },
+    "主角_女": {
+      "时空": "主角_女_时空",
+      "因果": "主角_女_因果",
+      "混沌": "主角_女_混沌",
+      "轮回": "主角_女_轮回",
+      "太初": "主角_女_太初"
     }
+  },
+  "uploadRules": {
+    "schemaVersion": "2.1",
+    "standardAtlas": {
+      "file": "<角色名>/atlas_8x11.webp",
+      "cols": 8,
+      "rows": 11,
+      "frameWidth": 192,
+      "frameHeight": 192
+    },
+    "legacyCompatibleFormats": [
+      "<角色名>/sprites_8f.webp",
+      "rootVariants.主角_男 (v2.0)"
+    ],
+    "heroBaseKeys": {
+      "male": "主角_男",
+      "female": "主角_女"
+    },
+    "divineRootPattern": "主角_{男|女}_{时空|因果|混沌|轮回|太初}/atlas_8x11.webp",
+    "strictGenderFallback": true,
+    "note": "新增女性神级灵根图集时，只需上传对应目录 atlas_8x11.webp 并在 characters 注册键名及递增 version；未上传时自动回退同性别主角基础形象，严禁跨性别混用，同时完整兼容旧版 v1.x/v2.0 规则。"
   }
 }
