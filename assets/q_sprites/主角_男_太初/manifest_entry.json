@@ -1,0 +1,81 @@
+{
+  "主角_男_太初": {
+    "file": "主角_男_太初/atlas_4x4.webp",
+    "sizeKB": 166.6,
+    "cols": 4,
+    "rows": 4,
+    "frameWidth": 192,
+    "frameHeight": 192,
+    "vramMB": 2.25,
+    "clips": {
+      "idle": {
+        "start": 0,
+        "count": 4,
+        "fps": 7,
+        "loop": true,
+        "pingpong": true
+      },
+      "charge": {
+        "start": 4,
+        "count": 2,
+        "fps": 8,
+        "loop": false,
+        "pingpong": false,
+        "holdLast": true
+      },
+      "windup": {
+        "start": 4,
+        "count": 2,
+        "fps": 9,
+        "loop": false,
+        "pingpong": false,
+        "holdLast": true
+      },
+      "attack": {
+        "start": 5,
+        "count": 3,
+        "fps": 12,
+        "loop": false,
+        "pingpong": false
+      },
+      "dodge": {
+        "start": 8,
+        "count": 2,
+        "fps": 10,
+        "loop": false,
+        "pingpong": false
+      },
+      "guard": {
+        "start": 10,
+        "count": 2,
+        "fps": 8,
+        "loop": false,
+        "pingpong": false,
+        "holdLast": true
+      },
+      "hurt": {
+        "start": 12,
+        "count": 1,
+        "fps": 8,
+        "loop": false,
+        "pingpong": false
+      },
+      "victory": {
+        "start": 13,
+        "count": 2,
+        "fps": 8,
+        "loop": false,
+        "pingpong": false,
+        "holdLast": true
+      },
+      "defeat": {
+        "start": 15,
+        "count": 1,
+        "fps": 6,
+        "loop": false,
+        "pingpong": false,
+        "holdLast": true
+      }
+    }
+  }
+}

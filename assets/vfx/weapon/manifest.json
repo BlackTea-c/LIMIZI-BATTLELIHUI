@@ -1,0 +1,22 @@
+{
+  "schema": "csmg_v35_weapon_vfx_v2",
+  "version": "2.2",
+  "repo": "BlackTea-c/LIMIZI-BATTLELIHUI",
+  "pattern": "assets/vfx/weapon/{vfxId}.png",
+  "files": [
+    "sword_arc.png",
+    "blade_cleave.png",
+    "spear_thrust.png",
+    "whip_curve.png",
+    "bow_arrow.png",
+    "staff_orb.png",
+    "fist_shock.png",
+    "cross_thunder.png"
+  ],
+  "heitian": [
+    "assets/vfx/heitian/cross_idle.png",
+    "assets/vfx/heitian/sword.png",
+    "assets/vfx/heitian/shield.png",
+    "assets/vfx/heitian/veil.png"
+  ]
+}
