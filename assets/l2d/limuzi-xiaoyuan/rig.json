@@ -1,0 +1,1592 @@
+{
+  "schema": 2,
+  "modelName": "limuzi-xiaoyuan-campus-hd",
+  "version": "1.0.0",
+  "headPivot": [
+    432,
+    297
+  ],
+  "neckPivot": [
+    432,
+    315
+  ],
+  "eyeRCenter": [
+    406,
+    244
+  ],
+  "eyeLCenter": [
+    458,
+    244
+  ],
+  "mouthCenter": [
+    432,
+    281
+  ],
+  "armSwing": {
+    "in": 0.25,
+    "out": 0.28,
+    "keepInFrame": true
+  },
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "headRange": {
+    "x": 0.82,
+    "y": 0.82,
+    "z": 0.85
+  },
+  "hairHang": 0.88,
+  "faceTurn": {
+    "chinHeight": 1.105,
+    "hairModel": "analytic"
+  },
+  "jawMesh": {
+    "dropPx": 2,
+    "pivotY": 276.84,
+    "width": 85.82,
+    "bottomY": 301.5
+  },
+  "mouth": {
+    "pxScale": 0.55,
+    "openGain": 0.72,
+    "formGain": 0.65,
+    "roundGain": 0.75
+  },
+  "physics": {
+    "chains": [
+      {
+        "id": "hair_front",
+        "nodes": [
+          {
+            "length": 0.8,
+            "reaction": 0.95,
+            "damping": 6.4,
+            "stiffness": 52,
+            "scale": 1
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamAngleZ",
+            "weight": 0.48960000000000004
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.1904
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.48960000000000004
+          },
+          {
+            "signal": "breeze1",
+            "weight": 0.75
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -6.936000000000001
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -10.200000000000001
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -5.2223999999999995
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -6.375,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -11.9
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1.15,
+        "damping": 0.9,
+        "intensity": "none",
+        "tuning": "hair",
+        "outputs": [
+          {
+            "param": "ParamHairFront",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "hair_side",
+        "nodes": [
+          {
+            "length": 0.95,
+            "reaction": 1,
+            "damping": 5.5,
+            "stiffness": 46,
+            "scale": 0.85
+          },
+          {
+            "length": 1.25,
+            "reaction": 1.15,
+            "damping": 4.4,
+            "stiffness": 36,
+            "scale": 1.15
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamAngleZ",
+            "weight": 0.72
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.27999999999999997
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.72
+          },
+          {
+            "signal": "breeze1",
+            "weight": 1
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -9.384
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -13.799999999999999
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -7.0656
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -8.625,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -16.099999999999998
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1.15,
+        "damping": 0.9,
+        "intensity": "none",
+        "tuning": "hair",
+        "outputs": [
+          {
+            "param": "ParamHairSide1",
+            "node": 0
+          },
+          {
+            "param": "ParamHairSide2",
+            "node": 1
+          }
+        ]
+      },
+      {
+        "id": "hair_back",
+        "nodes": [
+          {
+            "length": 1.15,
+            "reaction": 0.92,
+            "damping": 5,
+            "stiffness": 38,
+            "scale": 0.85
+          },
+          {
+            "length": 1.45,
+            "reaction": 1.1,
+            "damping": 4,
+            "stiffness": 30,
+            "scale": 1.15
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamAngleZ",
+            "weight": 0.6624000000000001
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.2576
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.6624
+          },
+          {
+            "param": "ParamAngleX",
+            "weight": -0.25
+          },
+          {
+            "signal": "breeze2",
+            "weight": 1
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -7.752000000000001
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -11.4
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -5.8368
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -7.125,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -13.299999999999999
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1.15,
+        "damping": 0.9,
+        "intensity": "none",
+        "tuning": "hair",
+        "outputs": [
+          {
+            "param": "ParamHairBack1",
+            "node": 0
+          },
+          {
+            "param": "ParamHairBack2",
+            "node": 1
+          }
+        ]
+      },
+      {
+        "id": "ahoge",
+        "nodes": [
+          {
+            "length": 0.65,
+            "reaction": 1.45,
+            "damping": 3.6,
+            "stiffness": 68,
+            "scale": 1.15
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamAngleZ",
+            "weight": 0.6120000000000001
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.238
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.612
+          },
+          {
+            "signal": "breeze1",
+            "weight": 1.6
+          },
+          {
+            "param": "ParamEyeLSmile",
+            "weight": 0.1
+          },
+          {
+            "param": "ParamEyeRSmile",
+            "weight": 0.1
+          },
+          {
+            "param": "ParamEyeStarry",
+            "weight": 0.28
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -12.959999999999999
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -20.52
+          },
+          {
+            "param": "ParamAngleY",
+            "weight": 11.879999999999999
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -9,
+            "clamp": 8
+          },
+          {
+            "param": "ParamBodyPosY",
+            "weight": 6.5,
+            "clamp": 8
+          },
+          {
+            "param": "ParamBodyPosZ",
+            "weight": 3.2,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -16
+          },
+          {
+            "signal": "shakeY",
+            "weight": 14
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1.15,
+        "damping": 0.9,
+        "intensity": "none",
+        "tuning": "hair",
+        "outputs": [
+          {
+            "param": "ParamAhoge",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "cat_ear",
+        "nodes": [
+          {
+            "length": 0.6,
+            "reaction": 1.25,
+            "damping": 5.4,
+            "stiffness": 88,
+            "scale": 1
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamBreath",
+            "weight": 0.14
+          },
+          {
+            "signal": "gravityY",
+            "weight": 0.16
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleY",
+            "weight": -21.599999999999998
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": 8.4,
+            "abs": true
+          },
+          {
+            "param": "ParamBodyPosY",
+            "weight": 7.5,
+            "clamp": 8
+          },
+          {
+            "param": "ParamBodyPosZ",
+            "weight": 3.8,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeY",
+            "weight": 14
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1,
+        "damping": 1,
+        "intensity": "ear",
+        "outputs": [
+          {
+            "param": "ParamCatEarBounce",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "eye_jelly_x",
+        "nodes": [
+          {
+            "length": 0.55,
+            "reaction": 1.35,
+            "damping": 4.2,
+            "stiffness": 95,
+            "scale": 1
+          }
+        ],
+        "angle": [],
+        "move": [
+          {
+            "param": "ParamEyeBallX",
+            "weight": -17.099999999999998
+          },
+          {
+            "param": "ParamAngleX",
+            "weight": -8.64
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -9.719999999999999
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -5,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -12
+          }
+        ],
+        "springs": "fixed",
+        "stiffness": 1,
+        "damping": 0.85,
+        "intensity": "jelly",
+        "outputs": [
+          {
+            "param": "ParamEyeJellyX",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "eye_jelly_y",
+        "nodes": [
+          {
+            "length": 0.55,
+            "reaction": 1.45,
+            "damping": 4,
+            "stiffness": 98,
+            "scale": 1
+          }
+        ],
+        "angle": [],
+        "move": [
+          {
+            "param": "ParamEyeBallY",
+            "weight": -17.099999999999998
+          },
+          {
+            "param": "ParamAngleY",
+            "weight": 9.719999999999999
+          },
+          {
+            "param": "ParamEyeLOpen",
+            "weight": 6.1875
+          },
+          {
+            "param": "ParamEyeROpen",
+            "weight": 6.1875
+          },
+          {
+            "param": "ParamBodyPosY",
+            "weight": 4.5,
+            "clamp": 8
+          },
+          {
+            "param": "ParamBodyPosZ",
+            "weight": 2.2,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeY",
+            "weight": 12
+          }
+        ],
+        "springs": "fixed",
+        "stiffness": 1,
+        "damping": 0.85,
+        "intensity": "jelly",
+        "outputs": [
+          {
+            "param": "ParamEyeJellyY",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "lash_wiggle",
+        "nodes": [
+          {
+            "length": 0.45,
+            "reaction": 1.5,
+            "damping": 5.8,
+            "stiffness": 120,
+            "scale": 1
+          }
+        ],
+        "angle": [],
+        "move": [
+          {
+            "param": "ParamEyeLOpen",
+            "weight": 7.199999999999999
+          },
+          {
+            "param": "ParamEyeROpen",
+            "weight": 7.199999999999999
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -8.639999999999999
+          }
+        ],
+        "springs": "fixed",
+        "stiffness": 1,
+        "damping": 1,
+        "intensity": "jelly",
+        "outputs": [
+          {
+            "param": "ParamLashWiggle",
+            "node": 0
+          }
+        ]
+      },
+      {
+        "id": "skirt",
+        "nodes": [
+          {
+            "length": 1.45,
+            "reaction": 0.95,
+            "damping": 4.3,
+            "stiffness": 32,
+            "scale": 1.05
+          },
+          {
+            "length": 1.85,
+            "reaction": 1.15,
+            "damping": 3.4,
+            "stiffness": 24,
+            "scale": 1.2
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.52
+          },
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -0.25
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.68
+          },
+          {
+            "signal": "breeze2",
+            "weight": 0.65
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -11.34
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -11.879999999999999
+          },
+          {
+            "param": "ParamAngleX",
+            "weight": -4.32
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -9.5,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -16
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1.035,
+        "damping": 0.9,
+        "intensity": "cloth",
+        "outputs": [
+          {
+            "param": "ParamSkirtSway",
+            "node": 0
+          },
+          {
+            "param": "ParamSkirtSway2",
+            "node": 1
+          }
+        ]
+      },
+      {
+        "id": "ribbon",
+        "nodes": [
+          {
+            "length": 1.1,
+            "reaction": 1.15,
+            "damping": 3.8,
+            "stiffness": 34,
+            "scale": 0.85
+          },
+          {
+            "length": 1.4,
+            "reaction": 1.35,
+            "damping": 3.1,
+            "stiffness": 26,
+            "scale": 1.2
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.598
+          },
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -0.2875
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.782
+          },
+          {
+            "signal": "breeze1",
+            "weight": 1.25
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -14.9688
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -15.6816
+          },
+          {
+            "param": "ParamAngleX",
+            "weight": -5.702400000000001
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -12.540000000000001,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -21.12
+          }
+        ],
+        "springs": "user",
+        "stiffness": 0.977,
+        "damping": 0.828,
+        "intensity": "cloth",
+        "outputs": [
+          {
+            "param": "ParamRibbonSway",
+            "node": 1
+          }
+        ]
+      },
+      {
+        "id": "tail",
+        "nodes": [
+          {
+            "length": 1.05,
+            "reaction": 0.9,
+            "damping": 3.4,
+            "stiffness": 28,
+            "scale": 0.85
+          },
+          {
+            "length": 1.35,
+            "reaction": 1.15,
+            "damping": 2.8,
+            "stiffness": 22,
+            "scale": 1.05
+          },
+          {
+            "length": 1.65,
+            "reaction": 1.35,
+            "damping": 2.3,
+            "stiffness": 17,
+            "scale": 1.2
+          }
+        ],
+        "angle": [
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": 0.48
+          },
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -0.25
+          },
+          {
+            "signal": "gravityX",
+            "weight": 0.65
+          },
+          {
+            "signal": "aquatic",
+            "weight": 1
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamBodyAngleX",
+            "weight": -11.52
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -9.984
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -8.5,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -14
+          }
+        ],
+        "springs": "user",
+        "stiffness": 0.78,
+        "damping": 0.82,
+        "intensity": "cloth",
+        "outputs": [
+          {
+            "param": "ParamTailSway",
+            "node": 2,
+            "clamp": 1.2
+          }
+        ]
+      },
+      {
+        "id": "head_pendant",
+        "nodes": [
+          {
+            "length": 0.85,
+            "reaction": 1,
+            "damping": 4.6,
+            "stiffness": 52,
+            "scale": 0.9
+          }
+        ],
+        "angle": [
+          {
+            "signal": "gravityX",
+            "weight": 0.72
+          }
+        ],
+        "move": [
+          {
+            "param": "ParamAngleX",
+            "weight": -9.384
+          },
+          {
+            "param": "ParamAngleZ",
+            "weight": -13.799999999999999
+          },
+          {
+            "param": "ParamBodyAngleZ",
+            "weight": -7.0656
+          },
+          {
+            "param": "ParamBodyPosX",
+            "weight": -8.625,
+            "clamp": 8
+          },
+          {
+            "signal": "shakeX",
+            "weight": -16.099999999999998
+          }
+        ],
+        "springs": "user",
+        "stiffness": 1,
+        "damping": 1,
+        "intensity": "none",
+        "tuning": "hair",
+        "outputs": [
+          {
+            "param": "ParamHeadPendant",
+            "node": 0
+          }
+        ]
+      }
+    ]
+  },
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "柔顺黑紫长后发",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        432,
+        185
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/limuzi-xiaoyuan/parts/back_hair.png",
+      "bounds": {
+        "x": 223.37,
+        "y": 133.6,
+        "w": 414.9,
+        "h": 496.84
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm & Sleeve",
+      "nameZh": "右臂与校服西装袖",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        358,
+        352
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/limuzi-xiaoyuan/parts/arm_R.png",
+      "bounds": {
+        "x": 244.35,
+        "y": 329.75,
+        "w": 142.13,
+        "h": 362.31
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm & Sleeve",
+      "nameZh": "左臂与校服西装袖",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        506,
+        352
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/limuzi-xiaoyuan/parts/arm_L.png",
+      "bounds": {
+        "x": 477.52,
+        "y": 329.75,
+        "w": 142.13,
+        "h": 362.31
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Body & Campus Uniform",
+      "nameZh": "校园西装制服与格裙",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        432,
+        581
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/limuzi-xiaoyuan/parts/body_inner.png",
+      "bounds": {
+        "x": 313.09,
+        "y": 289.8,
+        "w": 238.75,
+        "h": 854.2
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Neck Shadow",
+      "nameZh": "下颌颈影",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        432,
+        301
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/neck_shadow.png",
+      "bounds": {
+        "x": 414.13,
+        "y": 291.38,
+        "w": 36.05,
+        "h": 19.41
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "face_base",
+      "name": "Face Base",
+      "nameZh": "净面底模",
+      "group": "head",
+      "zIndex": 5,
+      "pivot": [
+        432,
+        233
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/limuzi-xiaoyuan/parts/face_base.png",
+      "bounds": {
+        "x": 372.42,
+        "y": 164.5,
+        "w": 119.19,
+        "h": 136.97
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "nameZh": "鼻尖",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        432,
+        263
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/limuzi-xiaoyuan/parts/nose.png",
+      "bounds": {
+        "x": 428.94,
+        "y": 258.31,
+        "w": 6.15,
+        "h": 9.13
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Eye Sclera",
+      "nameZh": "右眼白",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        406,
+        244
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 391.99,
+        "y": 238.73,
+        "w": 24.5,
+        "h": 13.17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Eye Sclera",
+      "nameZh": "左眼白",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        458,
+        244
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 447.8,
+        "y": 238.48,
+        "w": 24.38,
+        "h": 13.35
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Eye Iris",
+      "nameZh": "右宝石红瞳",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        406,
+        244
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 397.96,
+        "y": 235.98,
+        "w": 15.84,
+        "h": 16.03
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Eye Iris",
+      "nameZh": "左宝石红瞳",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        458,
+        244
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 450.3,
+        "y": 235.86,
+        "w": 15.79,
+        "h": 16.03
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_sub",
+      "name": "Right Eye Sub Gleam",
+      "nameZh": "右眼次高光",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        406,
+        244
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_R_highlight_sub.png",
+      "bounds": {
+        "x": 401.8,
+        "y": 246.52,
+        "w": 11.21,
+        "h": 4.94
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_sub",
+      "name": "Left Eye Sub Gleam",
+      "nameZh": "左眼次高光",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        458,
+        244
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_L_highlight_sub.png",
+      "bounds": {
+        "x": 449.64,
+        "y": 243.36,
+        "w": 16.14,
+        "h": 8.17
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Eye Highlight",
+      "nameZh": "右眼主高光",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        406,
+        244
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 397.23,
+        "y": 238.85,
+        "w": 15.78,
+        "h": 6.89
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Eye Highlight",
+      "nameZh": "左眼主高光",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        458,
+        244
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 452.32,
+        "y": 238.54,
+        "w": 11.33,
+        "h": 3.65
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Starry Gleam",
+      "nameZh": "右眼星芒高光",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        406,
+        244
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 398.91,
+        "y": 236.95,
+        "w": 13.94,
+        "h": 14.11
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Starry Gleam",
+      "nameZh": "左眼星芒高光",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        458,
+        244
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 451.25,
+        "y": 236.82,
+        "w": 13.89,
+        "h": 14.11
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lashes",
+      "nameZh": "右下睫毛",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        406,
+        244
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 389.73,
+        "y": 242.68,
+        "w": 23.53,
+        "h": 9.99
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lashes",
+      "nameZh": "左下睫毛",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        458,
+        244
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 451.09,
+        "y": 243.48,
+        "w": 22.67,
+        "h": 9.69
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lashes",
+      "nameZh": "右上睫毛与眼折",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        406,
+        244
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 381.75,
+        "y": 233.3,
+        "w": 38.7,
+        "h": 14.2
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lashes",
+      "nameZh": "左上睫毛与眼折",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        458,
+        244
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 443.78,
+        "y": 233.12,
+        "w": 37.96,
+        "h": 15.42
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Eye Closed",
+      "nameZh": "右闭眼睫毛",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        406,
+        244
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 384.05,
+        "y": 238.99,
+        "w": 35.47,
+        "h": 9.13
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Eye Closed",
+      "nameZh": "左闭眼睫毛",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        458,
+        244
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 443.44,
+        "y": 238.99,
+        "w": 35.66,
+        "h": 9.13
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity",
+      "nameZh": "口腔内腔",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        432,
+        281
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/limuzi-xiaoyuan/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 421.54,
+        "y": 274.74,
+        "w": 21.15,
+        "h": 12.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Mouth Tongue",
+      "nameZh": "舌头",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        432,
+        281
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 421.82,
+        "y": 275.13,
+        "w": 20.57,
+        "h": 13.07
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "上齿",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        432,
+        281
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/limuzi-xiaoyuan/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 425.18,
+        "y": 275.22,
+        "w": 14.03,
+        "h": 2.21
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Mouth Lips",
+      "nameZh": "张口唇线",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        432,
+        281
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/limuzi-xiaoyuan/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 421.54,
+        "y": 274.94,
+        "w": 21.15,
+        "h": 12.11
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Pout Mouth",
+      "nameZh": "嘟嘴口型",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        432,
+        281
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/mouth_pout.png",
+      "bounds": {
+        "x": 427.69,
+        "y": 275.32,
+        "w": 8.84,
+        "h": 10.77
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Mouth",
+      "nameZh": "温柔闭口微笑",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        432,
+        281
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/limuzi-xiaoyuan/parts/mouth_closed.png",
+      "bounds": {
+        "x": 423.55,
+        "y": 278.59,
+        "w": 17.11,
+        "h": 4.32
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Eyebrow",
+      "nameZh": "右细眉",
+      "group": "face",
+      "zIndex": 29,
+      "pivot": [
+        403,
+        226
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/limuzi-xiaoyuan/parts/brow_R.png",
+      "bounds": {
+        "x": 385.58,
+        "y": 223.03,
+        "w": 34.6,
+        "h": 5.1
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow",
+      "nameZh": "左细眉",
+      "group": "face",
+      "zIndex": 30,
+      "pivot": [
+        461,
+        226
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/limuzi-xiaoyuan/parts/brow_L.png",
+      "bounds": {
+        "x": 443.07,
+        "y": 222.94,
+        "w": 35.37,
+        "h": 5.58
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Locks",
+      "nameZh": "右侧长直鬓发",
+      "group": "hair",
+      "zIndex": 31,
+      "pivot": [
+        392,
+        167
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/limuzi-xiaoyuan/parts/hair_side_R.png",
+      "bounds": {
+        "x": 358.06,
+        "y": 143.02,
+        "w": 67.34,
+        "h": 325.89
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Locks",
+      "nameZh": "左侧长直鬓发",
+      "group": "hair",
+      "zIndex": 32,
+      "pivot": [
+        469,
+        165
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/limuzi-xiaoyuan/parts/hair_side_L.png",
+      "bounds": {
+        "x": 432,
+        "y": 140.67,
+        "w": 73.94,
+        "h": 330.13
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Front Bangs",
+      "nameZh": "轻盈前刘海",
+      "group": "hair",
+      "zIndex": 33,
+      "pivot": [
+        432,
+        155
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/limuzi-xiaoyuan/parts/hair_bangs.png",
+      "bounds": {
+        "x": 367.71,
+        "y": 134.6,
+        "w": 127.94,
+        "h": 147.16
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}
