@@ -1,27 +1,17 @@
 {
-  "schema": "csmg_v35_chibi_v2",
-  "version": "2.2",
+  "schema": "csmg_v35_chibi_v3",
+  "version": "2.3",
   "repo": "BlackTea-c/LIMIZI-BATTLELIHUI",
   "pattern": "assets/chibi/{actorId}/{phase}.webp",
-  "phases": [
-    "idle_0",
-    "idle_1",
-    "idle_2",
-    "idle_3",
-    "windup_0",
-    "windup_1",
-    "strike_0",
-    "strike_1",
-    "dodge_0",
-    "dodge_1",
-    "guard_0",
-    "guard_1",
-    "hurt",
-    "ult_0",
-    "ult_1",
-    "defeat"
+  "weapons": [
+    "sword",
+    "blade",
+    "spear",
+    "whip",
+    "bow",
+    "relic",
+    "unarmed"
   ],
-  "fallback": "assets/q_sprites/ (LOCAL_Q_MANIFEST v2.2)",
   "actors": [
     "主角_女",
     "主角_女_因果",

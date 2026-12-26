@@ -1,77 +1,77 @@
 {
   "主角_女_混沌": {
-    "file": "主角_女_混沌/atlas_4x4.webp",
-    "sizeKB": 174.0,
-    "cols": 4,
-    "rows": 4,
+    "file": "主角_女_混沌/atlas_8x6.webp",
+    "sizeKB": 358.2,
+    "cols": 8,
+    "rows": 6,
     "frameWidth": 192,
     "frameHeight": 192,
-    "vramMB": 2.25,
+    "vramMB": 6.75,
     "clips": {
       "idle": {
         "start": 0,
-        "count": 4,
-        "fps": 7,
+        "count": 8,
+        "fps": 10,
         "loop": true,
-        "pingpong": true
+        "pingpong": false
       },
       "charge": {
-        "start": 4,
-        "count": 2,
-        "fps": 8,
+        "start": 8,
+        "count": 5,
+        "fps": 14,
         "loop": false,
         "pingpong": false,
         "holdLast": true
       },
       "windup": {
-        "start": 4,
-        "count": 2,
-        "fps": 9,
+        "start": 8,
+        "count": 5,
+        "fps": 16,
         "loop": false,
         "pingpong": false,
         "holdLast": true
       },
       "attack": {
-        "start": 5,
-        "count": 3,
-        "fps": 12,
-        "loop": false,
-        "pingpong": false
-      },
-      "dodge": {
         "start": 8,
-        "count": 2,
-        "fps": 10,
+        "count": 16,
+        "fps": 18,
         "loop": false,
         "pingpong": false
       },
       "guard": {
-        "start": 10,
-        "count": 2,
-        "fps": 8,
+        "start": 24,
+        "count": 8,
+        "fps": 14,
         "loop": false,
         "pingpong": false,
         "holdLast": true
       },
+      "dodge": {
+        "start": 32,
+        "count": 4,
+        "fps": 14,
+        "loop": false,
+        "pingpong": false
+      },
       "hurt": {
-        "start": 12,
-        "count": 1,
-        "fps": 8,
+        "start": 36,
+        "count": 4,
+        "fps": 14,
         "loop": false,
         "pingpong": false
       },
       "victory": {
-        "start": 13,
-        "count": 2,
-        "fps": 8,
+        "start": 40,
+        "count": 6,
+        "fps": 12,
         "loop": false,
         "pingpong": false,
         "holdLast": true
       },
       "defeat": {
-        "start": 15,
-        "count": 1,
-        "fps": 6,
+        "start": 46,
+        "count": 2,
+        "fps": 8,
         "loop": false,
         "pingpong": false,
         "holdLast": true

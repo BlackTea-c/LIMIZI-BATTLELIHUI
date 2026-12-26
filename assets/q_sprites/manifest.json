@@ -1,5 +1,5 @@
 {
-  "version": "2.2",
+  "version": "2.3",
   "baseUrl": "https://raw.githubusercontent.com/BlackTea-c/LIMIZI-BATTLELIHUI/main/assets/q_sprites/",
   "cdnFallback": "https://cdn.jsdelivr.net/gh/BlackTea-c/LIMIZI-BATTLELIHUI@main/assets/q_sprites/",
   "aliases": {
@@ -11019,78 +11019,78 @@
       }
     },
     "主角_男_太初": {
-      "file": "主角_男_太初/atlas_4x4.webp",
-      "sizeKB": 166.6,
-      "cols": 4,
-      "rows": 4,
+      "file": "主角_男_太初/atlas_8x6.webp",
+      "sizeKB": 394.7,
+      "cols": 8,
+      "rows": 6,
       "frameWidth": 192,
       "frameHeight": 192,
-      "vramMB": 2.25,
+      "vramMB": 6.75,
       "clips": {
         "idle": {
           "start": 0,
-          "count": 4,
-          "fps": 7,
+          "count": 8,
+          "fps": 10,
           "loop": true,
-          "pingpong": true
+          "pingpong": false
         },
         "charge": {
-          "start": 4,
-          "count": 2,
-          "fps": 8,
+          "start": 8,
+          "count": 5,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "windup": {
-          "start": 4,
-          "count": 2,
-          "fps": 9,
+          "start": 8,
+          "count": 5,
+          "fps": 16,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "attack": {
-          "start": 5,
-          "count": 3,
-          "fps": 12,
-          "loop": false,
-          "pingpong": false
-        },
-        "dodge": {
           "start": 8,
-          "count": 2,
-          "fps": 10,
+          "count": 16,
+          "fps": 18,
           "loop": false,
           "pingpong": false
         },
         "guard": {
-          "start": 10,
-          "count": 2,
-          "fps": 8,
+          "start": 24,
+          "count": 8,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
+        "dodge": {
+          "start": 32,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
         "hurt": {
-          "start": 12,
-          "count": 1,
-          "fps": 8,
+          "start": 36,
+          "count": 4,
+          "fps": 14,
           "loop": false,
           "pingpong": false
         },
         "victory": {
-          "start": 13,
-          "count": 2,
-          "fps": 8,
+          "start": 40,
+          "count": 6,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "defeat": {
-          "start": 15,
-          "count": 1,
-          "fps": 6,
+          "start": 46,
+          "count": 2,
+          "fps": 8,
           "loop": false,
           "pingpong": false,
           "holdLast": true
@@ -11098,78 +11098,78 @@
       }
     },
     "主角_男_泠鸢合体": {
-      "file": "主角_男_泠鸢合体/atlas_4x4.webp",
-      "sizeKB": 179.2,
-      "cols": 4,
+      "file": "主角_男_泠鸢合体/atlas_8x4.webp",
+      "sizeKB": 343.5,
+      "cols": 8,
       "rows": 4,
       "frameWidth": 192,
       "frameHeight": 192,
-      "vramMB": 2.25,
+      "vramMB": 4.5,
       "clips": {
         "idle": {
           "start": 0,
-          "count": 4,
-          "fps": 7,
+          "count": 8,
+          "fps": 10,
           "loop": true,
-          "pingpong": true
+          "pingpong": false
         },
         "charge": {
-          "start": 4,
-          "count": 2,
-          "fps": 8,
+          "start": 8,
+          "count": 3,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "windup": {
-          "start": 4,
-          "count": 2,
-          "fps": 9,
+          "start": 8,
+          "count": 3,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "attack": {
-          "start": 5,
-          "count": 3,
-          "fps": 12,
+          "start": 8,
+          "count": 8,
+          "fps": 16,
           "loop": false,
           "pingpong": false
         },
         "dodge": {
-          "start": 8,
-          "count": 2,
-          "fps": 10,
+          "start": 16,
+          "count": 4,
+          "fps": 14,
           "loop": false,
           "pingpong": false
         },
         "guard": {
-          "start": 10,
-          "count": 2,
-          "fps": 8,
+          "start": 20,
+          "count": 4,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "hurt": {
-          "start": 12,
-          "count": 1,
-          "fps": 8,
+          "start": 24,
+          "count": 2,
+          "fps": 12,
           "loop": false,
           "pingpong": false
         },
         "victory": {
-          "start": 13,
-          "count": 2,
-          "fps": 8,
+          "start": 26,
+          "count": 4,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "defeat": {
-          "start": 15,
-          "count": 1,
-          "fps": 6,
+          "start": 30,
+          "count": 2,
+          "fps": 8,
           "loop": false,
           "pingpong": false,
           "holdLast": true
@@ -11177,78 +11177,78 @@
       }
     },
     "主角_女_泠鸢合体": {
-      "file": "主角_女_泠鸢合体/atlas_4x4.webp",
-      "sizeKB": 188.4,
-      "cols": 4,
+      "file": "主角_女_泠鸢合体/atlas_8x4.webp",
+      "sizeKB": 380.3,
+      "cols": 8,
       "rows": 4,
       "frameWidth": 192,
       "frameHeight": 192,
-      "vramMB": 2.25,
+      "vramMB": 4.5,
       "clips": {
         "idle": {
           "start": 0,
-          "count": 4,
-          "fps": 7,
+          "count": 8,
+          "fps": 10,
           "loop": true,
-          "pingpong": true
+          "pingpong": false
         },
         "charge": {
-          "start": 4,
-          "count": 2,
-          "fps": 8,
+          "start": 8,
+          "count": 3,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "windup": {
-          "start": 4,
-          "count": 2,
-          "fps": 9,
+          "start": 8,
+          "count": 3,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "attack": {
-          "start": 5,
-          "count": 3,
-          "fps": 12,
+          "start": 8,
+          "count": 8,
+          "fps": 16,
           "loop": false,
           "pingpong": false
         },
         "dodge": {
-          "start": 8,
-          "count": 2,
-          "fps": 10,
+          "start": 16,
+          "count": 4,
+          "fps": 14,
           "loop": false,
           "pingpong": false
         },
         "guard": {
-          "start": 10,
-          "count": 2,
-          "fps": 8,
+          "start": 20,
+          "count": 4,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "hurt": {
-          "start": 12,
-          "count": 1,
-          "fps": 8,
+          "start": 24,
+          "count": 2,
+          "fps": 12,
           "loop": false,
           "pingpong": false
         },
         "victory": {
-          "start": 13,
-          "count": 2,
-          "fps": 8,
+          "start": 26,
+          "count": 4,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "defeat": {
-          "start": 15,
-          "count": 1,
-          "fps": 6,
+          "start": 30,
+          "count": 2,
+          "fps": 8,
           "loop": false,
           "pingpong": false,
           "holdLast": true
@@ -11256,78 +11256,78 @@
       }
     },
     "李沐子_灵域": {
-      "file": "李沐子_灵域/atlas_4x4.webp",
-      "sizeKB": 165,
-      "cols": 4,
+      "file": "李沐子_灵域/atlas_8x4.webp",
+      "sizeKB": 320.5,
+      "cols": 8,
       "rows": 4,
       "frameWidth": 192,
       "frameHeight": 192,
-      "vramMB": 2.25,
+      "vramMB": 4.5,
       "clips": {
         "idle": {
           "start": 0,
-          "count": 4,
-          "fps": 7,
+          "count": 8,
+          "fps": 10,
           "loop": true,
-          "pingpong": true
+          "pingpong": false
         },
         "charge": {
-          "start": 4,
-          "count": 2,
-          "fps": 8,
+          "start": 8,
+          "count": 3,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "windup": {
-          "start": 4,
-          "count": 2,
-          "fps": 9,
+          "start": 8,
+          "count": 3,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "attack": {
-          "start": 5,
-          "count": 3,
-          "fps": 12,
+          "start": 8,
+          "count": 8,
+          "fps": 16,
           "loop": false,
           "pingpong": false
         },
         "dodge": {
-          "start": 8,
-          "count": 2,
-          "fps": 10,
+          "start": 16,
+          "count": 4,
+          "fps": 14,
           "loop": false,
           "pingpong": false
         },
         "guard": {
-          "start": 10,
-          "count": 2,
-          "fps": 8,
+          "start": 20,
+          "count": 4,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "hurt": {
-          "start": 12,
-          "count": 1,
-          "fps": 8,
+          "start": 24,
+          "count": 2,
+          "fps": 12,
           "loop": false,
           "pingpong": false
         },
         "victory": {
-          "start": 13,
-          "count": 2,
-          "fps": 8,
+          "start": 26,
+          "count": 4,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "defeat": {
-          "start": 15,
-          "count": 1,
-          "fps": 6,
+          "start": 30,
+          "count": 2,
+          "fps": 8,
           "loop": false,
           "pingpong": false,
           "holdLast": true
@@ -11335,78 +11335,78 @@
       }
     },
     "李沐子_灵域黑发": {
-      "file": "李沐子_灵域黑发/atlas_4x4.webp",
-      "sizeKB": 163.4,
-      "cols": 4,
+      "file": "李沐子_灵域黑发/atlas_8x4.webp",
+      "sizeKB": 318.5,
+      "cols": 8,
       "rows": 4,
       "frameWidth": 192,
       "frameHeight": 192,
-      "vramMB": 2.25,
+      "vramMB": 4.5,
       "clips": {
         "idle": {
           "start": 0,
-          "count": 4,
-          "fps": 7,
+          "count": 8,
+          "fps": 10,
           "loop": true,
-          "pingpong": true
+          "pingpong": false
         },
         "charge": {
-          "start": 4,
-          "count": 2,
-          "fps": 8,
+          "start": 8,
+          "count": 3,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "windup": {
-          "start": 4,
-          "count": 2,
-          "fps": 9,
+          "start": 8,
+          "count": 3,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "attack": {
-          "start": 5,
-          "count": 3,
-          "fps": 12,
+          "start": 8,
+          "count": 8,
+          "fps": 16,
           "loop": false,
           "pingpong": false
         },
         "dodge": {
-          "start": 8,
-          "count": 2,
-          "fps": 10,
+          "start": 16,
+          "count": 4,
+          "fps": 14,
           "loop": false,
           "pingpong": false
         },
         "guard": {
-          "start": 10,
-          "count": 2,
-          "fps": 8,
+          "start": 20,
+          "count": 4,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "hurt": {
-          "start": 12,
-          "count": 1,
-          "fps": 8,
+          "start": 24,
+          "count": 2,
+          "fps": 12,
           "loop": false,
           "pingpong": false
         },
         "victory": {
-          "start": 13,
-          "count": 2,
-          "fps": 8,
+          "start": 26,
+          "count": 4,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "defeat": {
-          "start": 15,
-          "count": 1,
-          "fps": 6,
+          "start": 30,
+          "count": 2,
+          "fps": 8,
           "loop": false,
           "pingpong": false,
           "holdLast": true
@@ -11414,78 +11414,78 @@
       }
     },
     "主角_女_混沌": {
-      "file": "主角_女_混沌/atlas_4x4.webp",
-      "sizeKB": 174,
-      "cols": 4,
-      "rows": 4,
+      "file": "主角_女_混沌/atlas_8x6.webp",
+      "sizeKB": 358.2,
+      "cols": 8,
+      "rows": 6,
       "frameWidth": 192,
       "frameHeight": 192,
-      "vramMB": 2.25,
+      "vramMB": 6.75,
       "clips": {
         "idle": {
           "start": 0,
-          "count": 4,
-          "fps": 7,
+          "count": 8,
+          "fps": 10,
           "loop": true,
-          "pingpong": true
+          "pingpong": false
         },
         "charge": {
-          "start": 4,
-          "count": 2,
-          "fps": 8,
+          "start": 8,
+          "count": 5,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "windup": {
-          "start": 4,
-          "count": 2,
-          "fps": 9,
+          "start": 8,
+          "count": 5,
+          "fps": 16,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "attack": {
-          "start": 5,
-          "count": 3,
-          "fps": 12,
-          "loop": false,
-          "pingpong": false
-        },
-        "dodge": {
           "start": 8,
-          "count": 2,
-          "fps": 10,
+          "count": 16,
+          "fps": 18,
           "loop": false,
           "pingpong": false
         },
         "guard": {
-          "start": 10,
-          "count": 2,
-          "fps": 8,
+          "start": 24,
+          "count": 8,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
+        "dodge": {
+          "start": 32,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
         "hurt": {
-          "start": 12,
-          "count": 1,
-          "fps": 8,
+          "start": 36,
+          "count": 4,
+          "fps": 14,
           "loop": false,
           "pingpong": false
         },
         "victory": {
-          "start": 13,
-          "count": 2,
-          "fps": 8,
+          "start": 40,
+          "count": 6,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "defeat": {
-          "start": 15,
-          "count": 1,
-          "fps": 6,
+          "start": 46,
+          "count": 2,
+          "fps": 8,
           "loop": false,
           "pingpong": false,
           "holdLast": true
@@ -11493,78 +11493,78 @@
       }
     },
     "主角_女_时空": {
-      "file": "主角_女_时空/atlas_4x4.webp",
-      "sizeKB": 152.6,
-      "cols": 4,
-      "rows": 4,
+      "file": "主角_女_时空/atlas_8x6.webp",
+      "sizeKB": 372.6,
+      "cols": 8,
+      "rows": 6,
       "frameWidth": 192,
       "frameHeight": 192,
-      "vramMB": 2.25,
+      "vramMB": 6.75,
       "clips": {
         "idle": {
           "start": 0,
-          "count": 4,
-          "fps": 7,
+          "count": 8,
+          "fps": 10,
           "loop": true,
-          "pingpong": true
+          "pingpong": false
         },
         "charge": {
-          "start": 4,
-          "count": 2,
-          "fps": 8,
+          "start": 8,
+          "count": 5,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "windup": {
-          "start": 4,
-          "count": 2,
-          "fps": 9,
+          "start": 8,
+          "count": 5,
+          "fps": 16,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "attack": {
-          "start": 5,
-          "count": 3,
-          "fps": 12,
-          "loop": false,
-          "pingpong": false
-        },
-        "dodge": {
           "start": 8,
-          "count": 2,
-          "fps": 10,
+          "count": 16,
+          "fps": 18,
           "loop": false,
           "pingpong": false
         },
         "guard": {
-          "start": 10,
-          "count": 2,
-          "fps": 8,
+          "start": 24,
+          "count": 8,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
+        "dodge": {
+          "start": 32,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
         "hurt": {
-          "start": 12,
-          "count": 1,
-          "fps": 8,
+          "start": 36,
+          "count": 4,
+          "fps": 14,
           "loop": false,
           "pingpong": false
         },
         "victory": {
-          "start": 13,
-          "count": 2,
-          "fps": 8,
+          "start": 40,
+          "count": 6,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "defeat": {
-          "start": 15,
-          "count": 1,
-          "fps": 6,
+          "start": 46,
+          "count": 2,
+          "fps": 8,
           "loop": false,
           "pingpong": false,
           "holdLast": true
@@ -11572,78 +11572,78 @@
       }
     },
     "主角_女_轮回": {
-      "file": "主角_女_轮回/atlas_4x4.webp",
-      "sizeKB": 169.7,
-      "cols": 4,
-      "rows": 4,
+      "file": "主角_女_轮回/atlas_8x6.webp",
+      "sizeKB": 330.1,
+      "cols": 8,
+      "rows": 6,
       "frameWidth": 192,
       "frameHeight": 192,
-      "vramMB": 2.25,
+      "vramMB": 6.75,
       "clips": {
         "idle": {
           "start": 0,
-          "count": 4,
-          "fps": 7,
+          "count": 8,
+          "fps": 10,
           "loop": true,
-          "pingpong": true
+          "pingpong": false
         },
         "charge": {
-          "start": 4,
-          "count": 2,
-          "fps": 8,
+          "start": 8,
+          "count": 5,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "windup": {
-          "start": 4,
-          "count": 2,
-          "fps": 9,
+          "start": 8,
+          "count": 5,
+          "fps": 16,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "attack": {
-          "start": 5,
-          "count": 3,
-          "fps": 12,
-          "loop": false,
-          "pingpong": false
-        },
-        "dodge": {
           "start": 8,
-          "count": 2,
-          "fps": 10,
+          "count": 16,
+          "fps": 18,
           "loop": false,
           "pingpong": false
         },
         "guard": {
-          "start": 10,
-          "count": 2,
-          "fps": 8,
+          "start": 24,
+          "count": 8,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
+        "dodge": {
+          "start": 32,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
         "hurt": {
-          "start": 12,
-          "count": 1,
-          "fps": 8,
+          "start": 36,
+          "count": 4,
+          "fps": 14,
           "loop": false,
           "pingpong": false
         },
         "victory": {
-          "start": 13,
-          "count": 2,
-          "fps": 8,
+          "start": 40,
+          "count": 6,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "defeat": {
-          "start": 15,
-          "count": 1,
-          "fps": 6,
+          "start": 46,
+          "count": 2,
+          "fps": 8,
           "loop": false,
           "pingpong": false,
           "holdLast": true
@@ -11651,78 +11651,78 @@
       }
     },
     "主角_女_因果": {
-      "file": "主角_女_因果/atlas_4x4.webp",
-      "sizeKB": 175.8,
-      "cols": 4,
-      "rows": 4,
+      "file": "主角_女_因果/atlas_8x6.webp",
+      "sizeKB": 333.3,
+      "cols": 8,
+      "rows": 6,
       "frameWidth": 192,
       "frameHeight": 192,
-      "vramMB": 2.25,
+      "vramMB": 6.75,
       "clips": {
         "idle": {
           "start": 0,
-          "count": 4,
-          "fps": 7,
+          "count": 8,
+          "fps": 10,
           "loop": true,
-          "pingpong": true
+          "pingpong": false
         },
         "charge": {
-          "start": 4,
-          "count": 2,
-          "fps": 8,
+          "start": 8,
+          "count": 5,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "windup": {
-          "start": 4,
-          "count": 2,
-          "fps": 9,
+          "start": 8,
+          "count": 5,
+          "fps": 16,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "attack": {
-          "start": 5,
-          "count": 3,
-          "fps": 12,
-          "loop": false,
-          "pingpong": false
-        },
-        "dodge": {
           "start": 8,
-          "count": 2,
-          "fps": 10,
+          "count": 16,
+          "fps": 18,
           "loop": false,
           "pingpong": false
         },
         "guard": {
-          "start": 10,
-          "count": 2,
-          "fps": 8,
+          "start": 24,
+          "count": 8,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
+        "dodge": {
+          "start": 32,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
         "hurt": {
-          "start": 12,
-          "count": 1,
-          "fps": 8,
+          "start": 36,
+          "count": 4,
+          "fps": 14,
           "loop": false,
           "pingpong": false
         },
         "victory": {
-          "start": 13,
-          "count": 2,
-          "fps": 8,
+          "start": 40,
+          "count": 6,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "defeat": {
-          "start": 15,
-          "count": 1,
-          "fps": 6,
+          "start": 46,
+          "count": 2,
+          "fps": 8,
           "loop": false,
           "pingpong": false,
           "holdLast": true
@@ -11730,78 +11730,1026 @@
       }
     },
     "主角_女_太初": {
-      "file": "主角_女_太初/atlas_4x4.webp",
-      "sizeKB": 170.9,
-      "cols": 4,
-      "rows": 4,
+      "file": "主角_女_太初/atlas_8x6.webp",
+      "sizeKB": 388.1,
+      "cols": 8,
+      "rows": 6,
       "frameWidth": 192,
       "frameHeight": 192,
-      "vramMB": 2.25,
+      "vramMB": 6.75,
       "clips": {
         "idle": {
           "start": 0,
-          "count": 4,
-          "fps": 7,
+          "count": 8,
+          "fps": 10,
           "loop": true,
-          "pingpong": true
+          "pingpong": false
         },
         "charge": {
-          "start": 4,
-          "count": 2,
-          "fps": 8,
+          "start": 8,
+          "count": 5,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "windup": {
-          "start": 4,
-          "count": 2,
-          "fps": 9,
+          "start": 8,
+          "count": 5,
+          "fps": 16,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "attack": {
-          "start": 5,
-          "count": 3,
-          "fps": 12,
-          "loop": false,
-          "pingpong": false
-        },
-        "dodge": {
           "start": 8,
-          "count": 2,
-          "fps": 10,
+          "count": 16,
+          "fps": 18,
           "loop": false,
           "pingpong": false
         },
         "guard": {
-          "start": 10,
-          "count": 2,
-          "fps": 8,
+          "start": 24,
+          "count": 8,
+          "fps": 14,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
+        "dodge": {
+          "start": 32,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
         "hurt": {
-          "start": 12,
-          "count": 1,
-          "fps": 8,
+          "start": 36,
+          "count": 4,
+          "fps": 14,
           "loop": false,
           "pingpong": false
         },
         "victory": {
-          "start": 13,
-          "count": 2,
-          "fps": 8,
+          "start": 40,
+          "count": 6,
+          "fps": 12,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "defeat": {
-          "start": 15,
-          "count": 1,
-          "fps": 6,
+          "start": 46,
+          "count": 2,
+          "fps": 8,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_男_刀": {
+      "file": "主角_男_刀/atlas_8x3.webp",
+      "sizeKB": 188.8,
+      "cols": 8,
+      "rows": 3,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 3.38,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 10,
+          "loop": true,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 8,
+          "count": 5,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 8,
+          "count": 5,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 18,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 8,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 0,
+          "count": 4,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "hurt": {
+          "start": 20,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 16,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 22,
+          "count": 2,
+          "fps": 8,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_男_枪": {
+      "file": "主角_男_枪/atlas_8x3.webp",
+      "sizeKB": 190.4,
+      "cols": 8,
+      "rows": 3,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 3.38,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 10,
+          "loop": true,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 8,
+          "count": 5,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 8,
+          "count": 5,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 18,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 8,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 0,
+          "count": 4,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "hurt": {
+          "start": 20,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 16,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 22,
+          "count": 2,
+          "fps": 8,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_男_鞭": {
+      "file": "主角_男_鞭/atlas_8x3.webp",
+      "sizeKB": 170.6,
+      "cols": 8,
+      "rows": 3,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 3.38,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 10,
+          "loop": true,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 8,
+          "count": 5,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 8,
+          "count": 5,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 18,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 8,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 0,
+          "count": 4,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "hurt": {
+          "start": 20,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 16,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 22,
+          "count": 2,
+          "fps": 8,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_男_弓": {
+      "file": "主角_男_弓/atlas_8x3.webp",
+      "sizeKB": 149,
+      "cols": 8,
+      "rows": 3,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 3.38,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 10,
+          "loop": true,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 8,
+          "count": 5,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 8,
+          "count": 5,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 18,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 8,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 0,
+          "count": 4,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "hurt": {
+          "start": 20,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 16,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 22,
+          "count": 2,
+          "fps": 8,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_男_法宝": {
+      "file": "主角_男_法宝/atlas_8x3.webp",
+      "sizeKB": 172.1,
+      "cols": 8,
+      "rows": 3,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 3.38,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 10,
+          "loop": true,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 8,
+          "count": 5,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 8,
+          "count": 5,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 18,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 8,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 0,
+          "count": 4,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "hurt": {
+          "start": 20,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 16,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 22,
+          "count": 2,
+          "fps": 8,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_男_空手": {
+      "file": "主角_男_空手/atlas_8x3.webp",
+      "sizeKB": 172.4,
+      "cols": 8,
+      "rows": 3,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 3.38,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 10,
+          "loop": true,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 8,
+          "count": 5,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 8,
+          "count": 5,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 18,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 8,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 0,
+          "count": 4,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "hurt": {
+          "start": 20,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 16,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 22,
+          "count": 2,
+          "fps": 8,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_女_刀": {
+      "file": "主角_女_刀/atlas_8x3.webp",
+      "sizeKB": 145.7,
+      "cols": 8,
+      "rows": 3,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 3.38,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 10,
+          "loop": true,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 8,
+          "count": 5,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 8,
+          "count": 5,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 18,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 8,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 0,
+          "count": 4,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "hurt": {
+          "start": 20,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 16,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 22,
+          "count": 2,
+          "fps": 8,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_女_枪": {
+      "file": "主角_女_枪/atlas_8x3.webp",
+      "sizeKB": 153.2,
+      "cols": 8,
+      "rows": 3,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 3.38,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 10,
+          "loop": true,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 8,
+          "count": 5,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 8,
+          "count": 5,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 18,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 8,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 0,
+          "count": 4,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "hurt": {
+          "start": 20,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 16,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 22,
+          "count": 2,
+          "fps": 8,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_女_鞭": {
+      "file": "主角_女_鞭/atlas_8x3.webp",
+      "sizeKB": 150.8,
+      "cols": 8,
+      "rows": 3,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 3.38,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 10,
+          "loop": true,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 8,
+          "count": 5,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 8,
+          "count": 5,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 18,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 8,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 0,
+          "count": 4,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "hurt": {
+          "start": 20,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 16,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 22,
+          "count": 2,
+          "fps": 8,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_女_弓": {
+      "file": "主角_女_弓/atlas_8x3.webp",
+      "sizeKB": 149.7,
+      "cols": 8,
+      "rows": 3,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 3.38,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 10,
+          "loop": true,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 8,
+          "count": 5,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 8,
+          "count": 5,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 18,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 8,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 0,
+          "count": 4,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "hurt": {
+          "start": 20,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 16,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 22,
+          "count": 2,
+          "fps": 8,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_女_法宝": {
+      "file": "主角_女_法宝/atlas_8x3.webp",
+      "sizeKB": 166.9,
+      "cols": 8,
+      "rows": 3,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 3.38,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 10,
+          "loop": true,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 8,
+          "count": 5,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 8,
+          "count": 5,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 18,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 8,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 0,
+          "count": 4,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "hurt": {
+          "start": 20,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 16,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 22,
+          "count": 2,
+          "fps": 8,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        }
+      }
+    },
+    "主角_女_空手": {
+      "file": "主角_女_空手/atlas_8x3.webp",
+      "sizeKB": 158.9,
+      "cols": 8,
+      "rows": 3,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 3.38,
+      "clips": {
+        "idle": {
+          "start": 0,
+          "count": 8,
+          "fps": 10,
+          "loop": true,
+          "pingpong": false
+        },
+        "charge": {
+          "start": 8,
+          "count": 5,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "windup": {
+          "start": 8,
+          "count": 5,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 18,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 8,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "guard": {
+          "start": 0,
+          "count": 4,
+          "fps": 10,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "hurt": {
+          "start": 20,
+          "count": 4,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false
+        },
+        "victory": {
+          "start": 16,
+          "count": 8,
+          "fps": 14,
+          "loop": false,
+          "pingpong": false,
+          "holdLast": true
+        },
+        "defeat": {
+          "start": 22,
+          "count": 2,
+          "fps": 8,
           "loop": false,
           "pingpong": false,
           "holdLast": true
@@ -11845,5 +12793,23 @@
     "divineRootPattern": "主角_{男|女}_{时空|因果|混沌|轮回|太初}/atlas_8x11.webp",
     "strictGenderFallback": true,
     "note": "新增女性神级灵根图集时，只需上传对应目录 atlas_8x11.webp 并在 characters 注册键名及递增 version；未上传时自动回退同性别主角基础形象，严禁跨性别混用，同时完整兼容旧版 v1.x/v2.0 规则。"
+  },
+  "weaponVariants": {
+    "主角_男": {
+      "blade": "主角_男_刀",
+      "spear": "主角_男_枪",
+      "whip": "主角_男_鞭",
+      "bow": "主角_男_弓",
+      "relic": "主角_男_法宝",
+      "unarmed": "主角_男_空手"
+    },
+    "主角_女": {
+      "blade": "主角_女_刀",
+      "spear": "主角_女_枪",
+      "whip": "主角_女_鞭",
+      "bow": "主角_女_弓",
+      "relic": "主角_女_法宝",
+      "unarmed": "主角_女_空手"
+    }
   }
 }

@@ -1,0 +1,81 @@
+{
+  "主角_男_弓": {
+    "file": "主角_男_弓/atlas_8x3.webp",
+    "sizeKB": 149.0,
+    "cols": 8,
+    "rows": 3,
+    "frameWidth": 192,
+    "frameHeight": 192,
+    "vramMB": 3.38,
+    "clips": {
+      "idle": {
+        "start": 0,
+        "count": 8,
+        "fps": 10,
+        "loop": true,
+        "pingpong": false
+      },
+      "charge": {
+        "start": 8,
+        "count": 5,
+        "fps": 14,
+        "loop": false,
+        "pingpong": false,
+        "holdLast": true
+      },
+      "windup": {
+        "start": 8,
+        "count": 5,
+        "fps": 16,
+        "loop": false,
+        "pingpong": false,
+        "holdLast": true
+      },
+      "attack": {
+        "start": 8,
+        "count": 16,
+        "fps": 18,
+        "loop": false,
+        "pingpong": false
+      },
+      "dodge": {
+        "start": 8,
+        "count": 4,
+        "fps": 14,
+        "loop": false,
+        "pingpong": false
+      },
+      "guard": {
+        "start": 0,
+        "count": 4,
+        "fps": 10,
+        "loop": false,
+        "pingpong": false,
+        "holdLast": true
+      },
+      "hurt": {
+        "start": 20,
+        "count": 4,
+        "fps": 14,
+        "loop": false,
+        "pingpong": false
+      },
+      "victory": {
+        "start": 16,
+        "count": 8,
+        "fps": 14,
+        "loop": false,
+        "pingpong": false,
+        "holdLast": true
+      },
+      "defeat": {
+        "start": 22,
+        "count": 2,
+        "fps": 8,
+        "loop": false,
+        "pingpong": false,
+        "holdLast": true
+      }
+    }
+  }
+}
