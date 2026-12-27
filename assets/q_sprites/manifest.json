@@ -8519,46 +8519,6 @@
         }
       },
       "weaponAttacks": {
-        "whip": {
-          "file": "主角_男_时空/weapon_whip_16f.webp",
-          "sizeKB": 150.3,
-          "cols": 8,
-          "rows": 2,
-          "frameWidth": 192,
-          "frameHeight": 192,
-          "clips": {
-            "attack": {
-              "start": 0,
-              "count": 16,
-              "fps": 16,
-              "loop": false,
-              "pingpong": false
-            },
-            "charge": {
-              "start": 0,
-              "count": 6,
-              "fps": 12,
-              "loop": false,
-              "pingpong": false,
-              "holdLast": true
-            },
-            "windup": {
-              "start": 0,
-              "count": 6,
-              "fps": 14,
-              "loop": false,
-              "pingpong": false,
-              "holdLast": true
-            },
-            "cast": {
-              "start": 0,
-              "count": 16,
-              "fps": 16,
-              "loop": false,
-              "pingpong": false
-            }
-          }
-        },
         "bow": {
           "file": "主角_男_时空/weapon_bow_16f.webp",
           "sizeKB": 150.3,
@@ -8772,6 +8732,94 @@
         "spear": {
           "file": "主角_男_时空/weapon_spear_8x11.webp",
           "sizeKB": 731,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "时空",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
+        },
+        "whip": {
+          "file": "主角_男_时空/weapon_whip_8x11.webp",
+          "sizeKB": 689.7,
           "cols": 8,
           "rows": 11,
           "frameWidth": 192,
