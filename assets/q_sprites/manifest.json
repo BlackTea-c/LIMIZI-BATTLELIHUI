@@ -9205,6 +9205,536 @@
           "pingpong": false,
           "holdLast": true
         }
+      },
+      "weaponFull": {
+        "blade": {
+          "file": "主角_男_混沌/weapon_blade_8x11.webp",
+          "sizeKB": 666.6,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "混沌",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
+        },
+        "spear": {
+          "file": "主角_男_混沌/weapon_spear_8x11.webp",
+          "sizeKB": 743.7,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "混沌",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
+        },
+        "whip": {
+          "file": "主角_男_混沌/weapon_whip_8x11.webp",
+          "sizeKB": 690.6,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "混沌",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
+        },
+        "bow": {
+          "file": "主角_男_混沌/weapon_bow_8x11.webp",
+          "sizeKB": 699.4,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "混沌",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
+        },
+        "relic": {
+          "file": "主角_男_混沌/weapon_relic_8x11.webp",
+          "sizeKB": 656.9,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "混沌",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
+        },
+        "unarmed": {
+          "file": "主角_男_混沌/weapon_unarmed_8x11.webp",
+          "sizeKB": 615.2,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "混沌",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
+        }
       }
     },
     "主角_男_轮回": {
