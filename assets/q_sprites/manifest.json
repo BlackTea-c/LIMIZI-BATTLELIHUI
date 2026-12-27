@@ -1,5 +1,5 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "baseUrl": "https://raw.githubusercontent.com/BlackTea-c/LIMIZI-BATTLELIHUI/main/assets/q_sprites/",
   "cdnFallback": "https://cdn.jsdelivr.net/gh/BlackTea-c/LIMIZI-BATTLELIHUI@main/assets/q_sprites/",
   "aliases": {
@@ -8516,6 +8516,248 @@
           "loop": false,
           "pingpong": false,
           "holdLast": true
+        }
+      },
+      "weaponAttacks": {
+        "blade": {
+          "file": "主角_男_时空/weapon_blade_16f.webp",
+          "sizeKB": 146.8,
+          "cols": 8,
+          "rows": 2,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "clips": {
+            "attack": {
+              "start": 0,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 0,
+              "count": 6,
+              "fps": 12,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 0,
+              "count": 6,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 0,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            }
+          }
+        },
+        "spear": {
+          "file": "主角_男_时空/weapon_spear_16f.webp",
+          "sizeKB": 146.9,
+          "cols": 8,
+          "rows": 2,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "clips": {
+            "attack": {
+              "start": 0,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 0,
+              "count": 6,
+              "fps": 12,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 0,
+              "count": 6,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 0,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            }
+          }
+        },
+        "whip": {
+          "file": "主角_男_时空/weapon_whip_16f.webp",
+          "sizeKB": 150.3,
+          "cols": 8,
+          "rows": 2,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "clips": {
+            "attack": {
+              "start": 0,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 0,
+              "count": 6,
+              "fps": 12,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 0,
+              "count": 6,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 0,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            }
+          }
+        },
+        "bow": {
+          "file": "主角_男_时空/weapon_bow_16f.webp",
+          "sizeKB": 150.3,
+          "cols": 8,
+          "rows": 2,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "clips": {
+            "attack": {
+              "start": 0,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 0,
+              "count": 6,
+              "fps": 12,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 0,
+              "count": 6,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 0,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            }
+          }
+        },
+        "relic": {
+          "file": "主角_男_时空/weapon_relic_16f.webp",
+          "sizeKB": 142.3,
+          "cols": 8,
+          "rows": 2,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "clips": {
+            "attack": {
+              "start": 0,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 0,
+              "count": 6,
+              "fps": 12,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 0,
+              "count": 6,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 0,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            }
+          }
+        },
+        "unarmed": {
+          "file": "主角_男_时空/weapon_unarmed_16f.webp",
+          "sizeKB": 130.8,
+          "cols": 8,
+          "rows": 2,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "clips": {
+            "attack": {
+              "start": 0,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 0,
+              "count": 6,
+              "fps": 12,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 0,
+              "count": 6,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 0,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            }
+          }
         }
       }
     },
