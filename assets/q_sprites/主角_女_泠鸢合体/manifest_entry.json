@@ -84,6 +84,31 @@
         "pingpong": false,
         "holdLast": true
       }
+    },
+    "transformAtlas": {
+      "file": "主角_女_泠鸢合体/transform_8x4.webp",
+      "sizeKB": 374.6,
+      "cols": 8,
+      "rows": 4,
+      "frameWidth": 192,
+      "frameHeight": 192,
+      "vramMB": 4.5,
+      "clips": {
+        "merge": {
+          "start": 0,
+          "count": 16,
+          "fps": 12,
+          "loop": false,
+          "pingpong": false
+        },
+        "unmerge": {
+          "start": 16,
+          "count": 16,
+          "fps": 12,
+          "loop": false,
+          "pingpong": false
+        }
+      }
     }
   }
 }
