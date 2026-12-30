@@ -14233,81 +14233,619 @@
       }
     },
     "主角_女_时空": {
-      "file": "主角_女_时空/atlas_8x6.webp",
-      "sizeKB": 372.6,
+      "file": "主角_女_时空/atlas_8x11.webp",
+      "sizeKB": 759.6,
       "cols": 8,
-      "rows": 6,
+      "rows": 11,
       "frameWidth": 192,
       "frameHeight": 192,
-      "vramMB": 6.75,
+      "vramMB": 12.38,
       "clips": {
         "idle": {
           "start": 0,
           "count": 8,
-          "fps": 10,
+          "fps": 8,
           "loop": true,
+          "pingpong": false,
+          "blinkFrame": 84,
+          "blinkEveryLoops": 3
+        },
+        "attack": {
+          "start": 8,
+          "count": 16,
+          "fps": 16,
+          "loop": false,
           "pingpong": false
         },
         "charge": {
-          "start": 8,
-          "count": 5,
-          "fps": 14,
+          "start": 24,
+          "count": 8,
+          "fps": 11,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "windup": {
-          "start": 8,
-          "count": 5,
-          "fps": 16,
+          "start": 24,
+          "count": 8,
+          "fps": 11,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
-        "attack": {
+        "cast": {
           "start": 8,
           "count": 16,
-          "fps": 18,
+          "fps": 16,
+          "loop": false,
+          "pingpong": false
+        },
+        "dodge": {
+          "start": 32,
+          "count": 8,
+          "fps": 13,
           "loop": false,
           "pingpong": false
         },
         "guard": {
-          "start": 24,
-          "count": 8,
-          "fps": 14,
-          "loop": false,
-          "pingpong": false,
-          "holdLast": true
-        },
-        "dodge": {
-          "start": 32,
-          "count": 4,
-          "fps": 14,
+          "start": 40,
+          "count": 12,
+          "fps": 13,
           "loop": false,
           "pingpong": false
         },
         "hurt": {
-          "start": 36,
-          "count": 4,
+          "start": 52,
+          "count": 8,
           "fps": 14,
           "loop": false,
           "pingpong": false
         },
         "victory": {
-          "start": 40,
-          "count": 6,
-          "fps": 12,
+          "start": 60,
+          "count": 16,
+          "fps": 11,
           "loop": false,
           "pingpong": false,
           "holdLast": true
         },
         "defeat": {
-          "start": 46,
-          "count": 2,
-          "fps": 8,
+          "start": 76,
+          "count": 8,
+          "fps": 10,
           "loop": false,
           "pingpong": false,
           "holdLast": true
+        }
+      },
+      "weaponFull": {
+        "blade": {
+          "file": "主角_女_时空/weapon_blade_8x11.webp",
+          "sizeKB": 769.8,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
+        },
+        "spear": {
+          "file": "主角_女_时空/weapon_spear_8x11.webp",
+          "sizeKB": 785.5,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
+        },
+        "whip": {
+          "file": "主角_女_时空/weapon_whip_8x11.webp",
+          "sizeKB": 792,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
+        },
+        "bow": {
+          "file": "主角_女_时空/weapon_bow_8x11.webp",
+          "sizeKB": 760,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
+        },
+        "relic": {
+          "file": "主角_女_时空/weapon_relic_8x11.webp",
+          "sizeKB": 788,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
+        },
+        "unarmed": {
+          "file": "主角_女_时空/weapon_unarmed_8x11.webp",
+          "sizeKB": 698,
+          "cols": 8,
+          "rows": 11,
+          "frameWidth": 192,
+          "frameHeight": 192,
+          "vramMB": 12.38,
+          "root": "",
+          "clips": {
+            "idle": {
+              "start": 0,
+              "count": 8,
+              "fps": 8,
+              "loop": true,
+              "pingpong": false,
+              "blinkFrame": 84,
+              "blinkEveryLoops": 3
+            },
+            "attack": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "charge": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "windup": {
+              "start": 24,
+              "count": 8,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "cast": {
+              "start": 8,
+              "count": 16,
+              "fps": 16,
+              "loop": false,
+              "pingpong": false
+            },
+            "dodge": {
+              "start": 32,
+              "count": 8,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "guard": {
+              "start": 40,
+              "count": 12,
+              "fps": 13,
+              "loop": false,
+              "pingpong": false
+            },
+            "hurt": {
+              "start": 52,
+              "count": 8,
+              "fps": 14,
+              "loop": false,
+              "pingpong": false
+            },
+            "victory": {
+              "start": 60,
+              "count": 16,
+              "fps": 11,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            },
+            "defeat": {
+              "start": 76,
+              "count": 8,
+              "fps": 10,
+              "loop": false,
+              "pingpong": false,
+              "holdLast": true
+            }
+          }
         }
       }
     },
