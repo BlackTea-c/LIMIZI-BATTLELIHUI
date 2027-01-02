@@ -5,7 +5,9 @@
   "note": "静态基底优先零外链复用 命轨API桥 mapPlate(id)；本目录按需挂载扩展体裁背景/可破坏前景层（bg.webp / fg.webp）及内置棋盘云端舞台背景（xian_arena.webp / city_arena.webp）。",
   "arenas": {
     "xian_arena": { "label": "云巅问道台", "file": "xian_arena.webp" },
-    "city_arena": { "label": "都市穹顶结界", "file": "city_arena.webp" }
+    "city_arena": { "label": "都市穹顶结界", "file": "city_arena.webp" },
+    "desk_day":   { "label": "白玉流云锦案（昼览手牌案）", "file": "desk_day.webp" },
+    "desk_night": { "label": "青玉云纹石案（夜览手牌案）", "file": "desk_night.webp" }
   },
   "genres": {
     "xianxia":   { "label": "修仙", "layers": ["bg.webp"] },
