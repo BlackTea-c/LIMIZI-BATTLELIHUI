@@ -8785,7 +8785,7 @@
         },
         "bow": {
           "file": "主角_男_时空/weapon_bow_8x11.webp",
-          "sizeKB": 780.7,
+          "sizeKB": 781.3,
           "cols": 8,
           "rows": 11,
           "frameWidth": 192,
@@ -15740,7 +15740,7 @@
         },
         "bow": {
           "file": "主角_女_轮回/weapon_bow_8x11.webp",
-          "sizeKB": 697.4,
+          "sizeKB": 730.1,
           "cols": 8,
           "rows": 11,
           "frameWidth": 192,
@@ -16357,7 +16357,7 @@
         },
         "bow": {
           "file": "主角_女_因果/weapon_bow_8x11.webp",
-          "sizeKB": 772,
+          "sizeKB": 775,
           "cols": 8,
           "rows": 11,
           "frameWidth": 192,
@@ -17501,7 +17501,7 @@
     },
     "主角_男_弓": {
       "file": "主角_男_弓/atlas_8x11.webp",
-      "sizeKB": 688.7,
+      "sizeKB": 693.6,
       "cols": 8,
       "rows": 11,
       "frameWidth": 192,
@@ -18023,7 +18023,7 @@
     },
     "主角_女_弓": {
       "file": "主角_女_弓/atlas_8x11.webp",
-      "sizeKB": 728.6,
+      "sizeKB": 743.8,
       "cols": 8,
       "rows": 11,
       "frameWidth": 192,
