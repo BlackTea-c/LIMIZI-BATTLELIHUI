@@ -1,0 +1,21 @@
+{
+  "schema": "csmg_v35_stages_v1",
+  "repo": "BlackTea-c/LIMIZI-BATTLELIHUI",
+  "pattern": "assets/stages/{genre}/{layer}.webp",
+  "note": "静态基底优先零外链复用 命轨API桥 mapPlate(id)；本目录按需挂载扩展体裁背景/可破坏前景层（bg.webp / fg.webp）及内置棋盘云端舞台背景（xian_arena.webp / city_arena.webp）。",
+  "arenas": {
+    "xian_arena": { "label": "云巅问道台", "file": "xian_arena.webp" },
+    "city_arena": { "label": "都市穹顶结界", "file": "city_arena.webp" }
+  },
+  "genres": {
+    "xianxia":   { "label": "修仙", "layers": ["bg.webp"] },
+    "melee":     { "label": "近战", "layers": ["bg.webp"] },
+    "street":    { "label": "巷战", "layers": ["bg.webp", "cover_fg.webp"] },
+    "gunfight":  { "label": "枪战", "layers": ["bg.webp", "cover_fg.webp"] },
+    "vehicle":   { "label": "车战", "layers": ["bg.webp", "road_scroll.webp"] },
+    "aerial":    { "label": "空战", "layers": ["bg.webp", "cloud_fg.webp"] },
+    "naval":     { "label": "海战", "layers": ["bg.webp", "wave_fg.webp"] },
+    "cyber":     { "label": "网战", "layers": ["bg.webp"] },
+    "formation": { "label": "战阵", "layers": ["bg.webp", "banner_fg.webp"] }
+  }
+}
