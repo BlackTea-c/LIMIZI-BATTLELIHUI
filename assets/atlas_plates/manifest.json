@@ -1,0 +1,128 @@
+{
+  "schema": "csmg_atlas_plates_v1",
+  "repo": "BlackTea-c/LIMIZI-BATTLELIHUI",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/BlackTea-c/LIMIZI-BATTLELIHUI@main/assets/atlas_plates/",
+  "rawBase": "https://raw.githubusercontent.com/BlackTea-c/LIMIZI-BATTLELIHUI/main/assets/atlas_plates/",
+  "plates": {
+    "alchemy-pavilion": {
+      "file": "alchemy-pavilion.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 57.2
+    },
+    "ancient-battlefield": {
+      "file": "ancient-battlefield.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 41.4
+    },
+    "ancient-market": {
+      "file": "ancient-market.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 69.4
+    },
+    "archipelago": {
+      "file": "archipelago.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 150.1
+    },
+    "bamboo-valley": {
+      "file": "bamboo-valley.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 105.4
+    },
+    "campus-sakura": {
+      "file": "campus-sakura.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 95.1
+    },
+    "cloud-citadel": {
+      "file": "cloud-citadel.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 188.9
+    },
+    "hotspring-secret": {
+      "file": "hotspring-secret.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 78.4
+    },
+    "imperial-palace": {
+      "file": "imperial-palace.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 68.1
+    },
+    "modern-room": {
+      "file": "modern-room.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 64.0
+    },
+    "moonhall": {
+      "file": "moonhall.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 105.7
+    },
+    "neon-plaza": {
+      "file": "neon-plaza.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 116.1
+    },
+    "night-street": {
+      "file": "night-street.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 113.2
+    },
+    "river-city": {
+      "file": "river-city.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 133.1
+    },
+    "snowpass": {
+      "file": "snowpass.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 158.3
+    },
+    "star-altar": {
+      "file": "star-altar.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 56.8
+    },
+    "sword-arena": {
+      "file": "sword-arena.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 78.8
+    },
+    "teahouse": {
+      "file": "teahouse.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 95.1
+    },
+    "water-town": {
+      "file": "water-town.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 188.7
+    },
+    "wilderness": {
+      "file": "wilderness.webp",
+      "width": 1024,
+      "height": 768,
+      "sizeKB": 155.3
+    }
+  }
+}
